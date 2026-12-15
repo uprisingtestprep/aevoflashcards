@@ -1,0 +1,2502 @@
+[
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Nettokosten der Ausbildung",
+  "back": "Gesamtkosten der Ausbildung minus die Erträge aus der produktiven Arbeit der Auszubildenden."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Was zählt zu den Erträgen der Ausbildung?",
+  "back": "Der Wert der produktiven Leistungen, die Auszubildende während der Ausbildung im Betrieb erbringen."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Quantitativer Ausbildungsbedarf",
+  "back": "Die Zahl der Nachwuchskräfte, die ein Betrieb in einem Zeitraum benötigt."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Qualitativer Ausbildungsbedarf",
+  "back": "Die Kenntnisse, Fertigkeiten und Fähigkeiten, über die künftige Fachkräfte im Betrieb verfügen sollen."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Wo steht die Pflicht zu angemessener Ausbildungsvergütung?",
+  "back": "In § 17 BBiG. Die Vergütung steigt mit jedem Ausbildungsjahr und darf eine gesetzliche Untergrenze nicht unterschreiten."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Ist ein Betrieb zur Ausbildung verpflichtet?",
+  "back": "Nein, Ausbildung ist freiwillig. Wer ausbilden will, muss aber als Ausbildungsstätte geeignet sein."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Wer ist zuständige Stelle für Industrie und Handel?",
+  "back": "Die Industrie- und Handelskammer (IHK). Im Handwerk ist es die Handwerkskammer."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Aufgaben der zuständigen Stelle",
+  "back": "Sie berät, überwacht die Ausbildung, führt das Verzeichnis der Berufsausbildungsverhältnisse und nimmt Prüfungen ab."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Demografischer Wandel und Ausbildung",
+  "back": "Weniger Schulabgänger und mehr Rentner erhöhen den Ersatzbedarf, eigene Ausbildung sichert den Nachwuchs."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Fachkräftesicherung",
+  "back": "Maßnahmen, mit denen ein Betrieb seinen künftigen Bedarf an qualifizierten Beschäftigten deckt, zum Beispiel durch eigene Ausbildung."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Employer Branding",
+  "back": "Der Aufbau einer attraktiven Arbeitgebermarke, um Bewerber und Beschäftigte zu gewinnen und zu halten."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Ausbildungsquote",
+  "back": "Der Anteil der Auszubildenden an allen Beschäftigten eines Betriebs."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Einstiegsqualifizierung (EQ)",
+  "back": "Ein langes betriebliches Praktikum zur Berufsorientierung, das auf die Ausbildung anrechenbar sein kann."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Assistierte Ausbildung",
+  "back": "Unterstützung der Agentur für Arbeit für Jugendliche und Betriebe, um Ausbildungsabbrüche zu vermeiden."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Verbundausbildung",
+  "back": "Mehrere Betriebe teilen sich die Vermittlung der Inhalte, wenn einer allein nicht alle Inhalte der Ausbildungsordnung abdecken kann."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Überbetriebliche Ausbildung",
+  "back": "Ergänzende Lehrgänge in einer Bildungsstätte, wenn der Betrieb Inhalte nicht selbst vermitteln kann."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Dualer Lernort",
+  "back": "Betrieb und Berufsschule: Das duale System verbindet praktische Ausbildung im Betrieb mit Unterricht in der Schule."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Rahmenlehrplan",
+  "back": "Von den Ländern erlassen und für die Berufsschule gültig, abgestimmt mit der Ausbildungsordnung."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Ausbildungsordnung",
+  "back": "Bundesweite Rechtsverordnung, die Dauer, Berufsbild, Rahmenplan und Prüfungsanforderungen eines Berufs festlegt."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Welche Gesetze ordnen die betriebliche Ausbildung?",
+  "back": "Das Berufsbildungsgesetz (BBiG), für das Handwerk ergänzt durch die Handwerksordnung (HwO)."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "§ 14 Abs. 1 Nr. 1 BBiG",
+  "back": "Der Ausbildende muss die Ausbildungsinhalte planmäßig, zeitlich und sachlich gegliedert so vermitteln, dass das Ziel erreicht wird."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "§ 14 Abs. 1 Nr. 3 BBiG",
+  "back": "Der Ausbildende hat kostenlos die Ausbildungsmittel bereitzustellen, die für Ausbildung und Prüfung erforderlich sind."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Betriebsvereinbarung",
+  "back": "Vereinbarung zwischen Arbeitgeber und Betriebsrat, die nach § 77 BetrVG unmittelbar und zwingend im Betrieb gilt."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Tarifvertrag und Ausbildung",
+  "back": "Er kann Vergütung und weitere Bedingungen verbindlich regeln, oft über der gesetzlichen Untergrenze."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Indirekte Ausbildungskosten",
+  "back": "Aufwand, der nicht als Zahlung erscheint, zum Beispiel die Zeit der Ausbilder für Anleitung und Betreuung."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Direkte Ausbildungskosten",
+  "back": "Unmittelbar zurechenbare Kosten wie Ausbildungsvergütung, Sozialabgaben, Ausbildungsmittel und Prüfungsgebühren."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Rekrutierungskosten",
+  "back": "Kosten für Stellenanzeigen, Auswahlverfahren und Einarbeitung bei der externen Gewinnung von Fachkräften."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Teilzeitberufsausbildung",
+  "back": "Nach § 7a BBiG möglich, wenn Auszubildender und Ausbildender es im Ausbildungsvertrag vereinbaren; ein berechtigtes Interesse ist nicht mehr nötig."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Berufsorientierung",
+  "back": "Prozess, in dem Jugendliche Berufe kennenlernen, um eine fundierte Entscheidung für eine Ausbildung zu treffen."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Ziel der Berufsausbildung (§ 1 Abs. 3 BBiG)",
+  "back": "Die für eine qualifizierte Tätigkeit nötigen Fertigkeiten, Kenntnisse und Fähigkeiten in einem geordneten Ausbildungsgang vermitteln."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Wer trägt die Kosten der Berufsschule?",
+  "back": "Das Land beziehungsweise der Schulträger, der Betrieb zahlt aber die Vergütung während der Schulzeit."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Ausbilder oder Ausbildender?",
+  "back": "Der Ausbildende ist der Vertragspartner, der Ausbilder vermittelt die Inhalte und kann dieselbe Person oder ein Beauftragter sein."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Ausbildungsmarketing",
+  "back": "Gezielte, zielgruppengerechte Information über Beruf, Verdienst und Perspektiven, um Bewerber zu gewinnen."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Welche Altersdaten helfen bei der Bedarfsanalyse?",
+  "back": "Die Altersstruktur der Beschäftigten, geplante Austritte und Fluktuation zeigen den künftigen Ersatzbedarf."
+ },
+ {
+  "domain": "ha1_nutzen_bedarf",
+  "front": "Warum lohnt sich Ausbildung langfristig?",
+  "back": "Der Betrieb spart Rekrutierungs- und Einarbeitungskosten und bindet passend qualifizierten Nachwuchs."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "Wer regelt im dualen System die betriebliche Ausbildung, wer die Berufsschule?",
+  "back": "Die betriebliche Ausbildung ist Bundesrecht (BBiG, HwO, Ausbildungsordnung). Die Berufsschule regeln die Länder über ihre Schulgesetze."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "Ausbildungsordnung oder Rahmenlehrplan: Was gehört zum Betrieb?",
+  "back": "Die Ausbildungsordnung mit dem Ausbildungsrahmenplan. Der Rahmenlehrplan gilt für die Berufsschule und stammt aus der Kultusministerkonferenz."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "Zuständige Stelle",
+  "back": "Die Kammer (IHK, Handwerkskammer, Landwirtschaftskammer und andere), die Ausbildung überwacht, berät, das Verzeichnis führt und Prüfungen organisiert."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "Welche Kammer ist für Friseurbetriebe zuständig?",
+  "back": "Die Handwerkskammer, weil der Friseurberuf zum Handwerk gehört."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "Berufsbildungsausschuss",
+  "back": "Gremium der Kammer aus Arbeitgebern, Arbeitnehmern und Lehrkräften berufsbildender Schulen (letztere mit beratender Stimme). Er wird in wichtigen Fragen der Berufsbildung gehört."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "Lernortkooperation",
+  "back": "Das Zusammenwirken der Lernorte Betrieb, Berufsschule und weiterer Bildungseinrichtungen (§ 2 Abs. 2 BBiG)."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "Wer muss Azubis für den Berufsschulunterricht freistellen?",
+  "back": "Der Ausbildende, § 15 BBiG. Für Jugendliche gelten zusätzlich Regelungen des Jugendarbeitsschutzgesetzes."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "Duales Studium: ausbildungsintegrierend",
+  "back": "Studium und anerkannter Ausbildungsberuf werden kombiniert, am Ende stehen Bachelor und Berufsabschluss."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "Vollzeitschulische Ausbildung",
+  "back": "Ausbildung überwiegend an einer Berufsfachschule mit Praktika nach Landesrecht, ohne Ausbildungsvertrag mit einem Betrieb."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "Übergangssystem",
+  "back": "Angebote für Jugendliche ohne Ausbildungsplatz, die auf eine Ausbildung vorbereiten, etwa das Berufsvorbereitungsjahr."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "Geltungsbereich des Berufsbildungsgesetzes",
+  "back": "Das BBiG regelt Berufsausbildungsvorbereitung, Berufsausbildung, berufliche Fortbildung und Umschulung. Es gilt nicht für die Ausbildung an berufsbildenden Schulen und Hochschulen."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "Berufsausbildungsvorbereitung",
+  "back": "Maßnahmen nach dem BBiG für Personen, die noch nicht ausbildungsreif sind, zum Beispiel mit Qualifizierungsbausteinen."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "DQR-Stufe des Meisters",
+  "back": "Stufe 6, vergleichbar mit dem Bachelor. Dreijährige Ausbildung Stufe 4, zweijährige Stufe 3, Master Stufe 7."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "Stufen der höheren Berufsbildung seit 2020",
+  "back": "Geprüfter Berufsspezialist, Bachelor Professional (zum Beispiel Meister, Fachwirt) und Master Professional (zum Beispiel Betriebswirt)."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "Sollrahmen der Ausbildungsdauer nach § 5 BBiG",
+  "back": "Nicht mehr als drei und nicht weniger als zwei Jahre. Dreieinhalb Jahre sind in einzelnen Berufen vorgesehen."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "Gestreckte Abschlussprüfung",
+  "back": "Abschlussprüfung in zwei Teilen. Teil 1 ersetzt die Zwischenprüfung und zählt zum Gesamtergebnis."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "Teilzeitberufsausbildung (§ 7a BBiG)",
+  "back": "Ausbildung mit gekürzter täglicher oder wöchentlicher Zeit, höchstens um die Hälfte. Die Gesamtdauer verlängert sich entsprechend."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "Wer beantragt die Eintragung in das Verzeichnis der Berufsausbildungsverhältnisse?",
+  "back": "Der Ausbildende bei der zuständigen Stelle, unverzüglich nach Vertragsabschluss."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "Aufgaben des BIBB",
+  "back": "Berufsbildungsforschung, Mitwirkung bei der Vorbereitung von Ausbildungsordnungen, Verzeichnis anerkannter Ausbildungsberufe."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "Umschulung oder Fortbildung?",
+  "back": "Umschulung führt zu einer anderen beruflichen Tätigkeit. Fortbildung erhält, erweitert oder erhöht die Qualifikation im selben Feld."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "Zusammensetzung eines Prüfungsausschusses",
+  "back": "Mindestens drei Mitglieder: Arbeitgeberseite, Arbeitnehmerseite in gleicher Zahl und mindestens eine Lehrkraft einer berufsbildenden Schule."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "Wer führt die Abschlussprüfung durch?",
+  "back": "Ein Prüfungsausschuss der zuständigen Stelle. Die Berufsschule prüft nicht für die Kammer."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "Berufsausbildungsbeihilfe (BAB)",
+  "back": "Finanzielle Hilfe der Agentur für Arbeit für Azubis, die nicht bei den Eltern wohnen können (SGB III)."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "Aufstiegs-BAföG",
+  "back": "Förderung für Meister-, Fachwirt- und ähnliche Aufstiegsfortbildungen nach dem AFBG, als Zuschuss und Darlehen."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "Blockunterricht",
+  "back": "Berufsschulunterricht in zusammenhängenden mehrwöchigen Blöcken statt an einzelnen Wochentagen."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "Handwerksordnung (HwO)",
+  "back": "Sie regelt ergänzend zum BBiG die Ausbildung im Handwerk. Zuständige Stelle ist die Handwerkskammer, die auch die Meisterprüfung abnimmt."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "Angemessene Vergütung (§ 17 BBiG)",
+  "back": "Auszubildende haben Anspruch auf eine angemessene, mit dem Lebensalter steigende Vergütung. Seit 2020 gilt zusätzlich eine gesetzliche Mindestausbildungsvergütung."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "Wer überwacht das Jugendarbeitsschutzgesetz?",
+  "back": "Die Aufsichtsbehörden der Länder, zum Beispiel die Arbeitsschutzbehörde. Die Kammer überwacht die Eignung der Ausbildung."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "Gleichwertigkeitsfeststellung ausländischer Abschlüsse",
+  "back": "Prüfung nach dem Berufsqualifikationsfeststellungsgesetz bei der zuständigen Stelle, für IHK-Berufe über die IHK FOSA."
+ },
+ {
+  "domain": "ha1_berufsbildungssystem",
+  "front": "Berufsschulpflicht",
+  "back": "Teilzeitschulpflicht nach der Vollzeitschulpflicht, geregelt durch die Schulgesetze der Länder. Berufsschulunterricht ist für Auszubildende in der Regel verpflichtend und kostenfrei."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Wer ist Ausbildender?",
+  "back": "Der Vertragspartner des Auszubildenden im Berufsausbildungsvertrag, meist der Inhaber oder das Unternehmen als Arbeitgeber."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Wer ist Ausbilder?",
+  "back": "Die Person, die Auszubildenden unmittelbar die Ausbildungsinhalte vermittelt und dafür persönlich und fachlich geeignet sein muss."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Was verlangt § 27 BBiG von der Ausbildungsstätte?",
+  "back": "Sie muss nach Art und Einrichtung geeignet sein, und die Zahl der Auszubildenden muss in angemessenem Verhältnis zur Zahl der Fachkräfte stehen."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Wann gilt eine Ausbildungsstätte trotz fehlender Inhalte als geeignet?",
+  "back": "Wenn die fehlenden Kenntnisse und Fertigkeiten durch Ausbildungsmaßnahmen außerhalb der Stätte ausgeglichen werden, zum Beispiel im Verbund."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Wer darf nach § 28 BBiG Auszubildende einstellen?",
+  "back": "Wer persönlich geeignet ist. Ausbilden darf nur, wer persönlich und fachlich geeignet ist."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Was gilt, wenn der Ausbildende fachlich nicht geeignet ist?",
+  "back": "Er darf einstellen, wenn er persönlich geeignet ist und einen fachlich geeigneten Ausbilder ausdrücklich bestellt (§ 28 Abs. 2 BBiG)."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Wann ist man persönlich nicht geeignet?",
+  "back": "Wer Kinder und Jugendliche nicht beschäftigen darf oder wiederholt oder schwer gegen das BBiG verstoßen hat (§ 29 BBiG)."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Woraus besteht die fachliche Eignung?",
+  "back": "Aus beruflichen sowie berufs- und arbeitspädagogischen Fertigkeiten, Kenntnissen und Fähigkeiten (§ 30 BBiG)."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Was gilt im Handwerk für die Ausbildereignung?",
+  "back": "Die berufs- und arbeitspädagogische Eignung ist durch Teil IV der Meisterprüfung nachgewiesen."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Wer überwacht die Eignung der Ausbildungsstätte?",
+  "back": "Die zuständige Stelle (zum Beispiel die Kammer) durch ihre Ausbildungsberater (§ 76 BBiG)."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Welche Rechte haben Ausbildungsberater?",
+  "back": "Sie dürfen während der Betriebszeiten die Stätte betreten und Auskünfte verlangen."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Wer ist zuständige Stelle im Handwerk?",
+  "back": "Die Handwerkskammer."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Wer ist zuständige Stelle für Industrie, Handel und Dienstleistung?",
+  "back": "Die Industrie- und Handelskammer."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Wer ist zuständige Stelle in der Landwirtschaft?",
+  "back": "Die Landwirtschaftskammer."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Was ist eine Ausbildungsordnung?",
+  "back": "Eine bundesweit geltende Rechtsverordnung, die Beruf, Dauer, Berufsbild, Rahmenplan und Prüfungsanforderungen festlegt."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Was ist der Unterschied zwischen Ausbildungsordnung und Rahmenlehrplan?",
+  "back": "Die Ausbildungsordnung regelt den Betrieb und kommt vom Bund, der Rahmenlehrplan regelt die Berufsschule und kommt von den Ländern."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Was sagt § 4 Abs. 3 BBiG?",
+  "back": "Für einen anerkannten Ausbildungsberuf darf nur nach der Ausbildungsordnung ausgebildet werden."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Was sagt § 4 Abs. 4 BBiG über Jugendliche?",
+  "back": "Jugendliche unter 18 dürfen nur in anerkannten Ausbildungsberufen ausgebildet werden, soweit die Ausbildung nicht auf weiterführende Bildungsgänge vorbereitet."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Was ist das Ausbildungsberufsbild?",
+  "back": "Die Liste der Fertigkeiten, Kenntnisse und Fähigkeiten, die in dem Beruf mindestens vermittelt werden müssen."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Was ist der Ausbildungsrahmenplan?",
+  "back": "Die sachliche und zeitliche Gliederung der Ausbildung als bundesweiter Richtwert für den betrieblichen Ausbildungsplan."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Wer führt das Verzeichnis der anerkannten Ausbildungsberufe?",
+  "back": "Das Bundesinstitut für Berufsbildung."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Was ist Verbundausbildung?",
+  "back": "Mehrere Betriebe oder Personen wirken zusammen, wobei die Verantwortung für alle Abschnitte und die Gesamtzeit gesichert sein muss (§ 10 Abs. 5 BBiG)."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Nenne die vier Formen der Verbundausbildung.",
+  "back": "Leitbetrieb mit Partnerbetrieben, Auftragsausbildung, Ausbildungskonsortium und Ausbildungsverein."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Was kennzeichnet das Leitbetrieb-Partnerbetrieb-Modell?",
+  "back": "Der Leitbetrieb schließt den Vertrag, koordiniert die Abschnitte, und die Partnerbetriebe vermitteln einzelne Teile."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Was kennzeichnet die Auftragsausbildung?",
+  "back": "Der Vertragsbetrieb bleibt Ausbildender und lässt einzelne Abschnitte gegen Kostenerstattung in einem anderen Betrieb durchführen."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Was kennzeichnet das Ausbildungskonsortium?",
+  "back": "Mehrere Betriebe schließen jeweils eigene Verträge, und die Auszubildenden wechseln nach gemeinsamem Plan zwischen ihnen."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Was kennzeichnet den Ausbildungsverein?",
+  "back": "Ein Trägerverein organisiert die Ausbildung und setzt die Auszubildenden in den Mitgliedsbetrieben ein."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Welche Vorteile bietet der Verbund?",
+  "back": "Auch spezialisierte Betriebe können ausbilden, die Auszubildenden lernen mehrere Betriebe kennen, und die Ausbildungsqualität steigt."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Was ist überbetriebliche Ausbildung?",
+  "back": "Lehrgänge in Bildungsstätten, die betriebliche Ausbildung ergänzen, wenn der Betrieb nicht alle Inhalte vermitteln kann."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Was gilt für die Vergütung bei überbetrieblichen Lehrgängen?",
+  "back": "Sie wird fortgezahlt, denn die Freistellung zählt zur Ausbildungszeit."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Wie lange darf ein Teil der Ausbildung im Ausland stattfinden?",
+  "back": "Bis zu einem Viertel der in der Ausbildungsordnung festgelegten Dauer (§ 2 Abs. 3 BBiG)."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Was ist eine Einstiegsqualifizierung?",
+  "back": "Ein betriebliches Langzeitpraktikum von vier bis zwölf Monaten, das auf eine Ausbildung vorbereitet und gefördert werden kann."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Was ist ein Ausbildungsbeauftragter?",
+  "back": "Eine Fachkraft, die unter Verantwortung des Ausbilders Teile der Ausbildung in der Fachabteilung vermittelt."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Was kann die zuständige Behörde bei dauerhaften Mängeln tun?",
+  "back": "Nach Mitteilung der Mängel und fruchtloser Frist das Einstellen und Ausbilden untersagen."
+ },
+ {
+  "domain": "ha1_betriebseignung_verbund",
+  "front": "Wer entscheidet über Ausnahmen beim Nachweis der Ausbildereignung?",
+  "back": "Die zuständige Stelle, also die jeweilige Kammer, wenn die Eignung auf andere Weise belegt ist."
+ },
+ {
+  "domain": "ha2_ausbildungsplan",
+  "front": "Was regelt die Ausbildungsordnung?",
+  "back": "Sie legt für einen anerkannten Ausbildungsberuf bundeseinheitlich Berufsbezeichnung, Dauer, Berufsbild, Ausbildungsrahmenplan und Prüfungsanforderungen fest. Sie ist eine Rechtsverordnung des Bundes."
+ },
+ {
+  "domain": "ha2_ausbildungsplan",
+  "front": "Wer erlässt den Rahmenlehrplan?",
+  "back": "Die Kultusministerkonferenz der Länder. Er gilt für den Unterricht an der Berufsschule und ist mit der Ausbildungsordnung abgestimmt."
+ },
+ {
+  "domain": "ha2_ausbildungsplan",
+  "front": "Ausbildungsrahmenplan: Aufgabe",
+  "back": "Gliedert die Mindestinhalte der Ausbildung sachlich und zeitlich. Er ist Anlage der Ausbildungsordnung und Grundlage des betrieblichen Ausbildungsplans."
+ },
+ {
+  "domain": "ha2_ausbildungsplan",
+  "front": "Betrieblicher Ausbildungsplan",
+  "back": "Der vom Betrieb erstellte Plan, der die Inhalte der Ausbildungsordnung auf die eigenen Abteilungen, Zeiten und Ausbilder überträgt."
+ },
+ {
+  "domain": "ha2_ausbildungsplan",
+  "front": "Wann darf vom Ausbildungsrahmenplan abgewichen werden?",
+  "back": "Wenn betriebspraktische Besonderheiten es erfordern und das Ausbildungsziel nicht gefährdet wird."
+ },
+ {
+  "domain": "ha2_ausbildungsplan",
+  "front": "Ausbildungsordnung vs. Rahmenlehrplan",
+  "back": "Ausbildungsordnung: Bund, betriebliche Ausbildung. Rahmenlehrplan: Länder, Berufsschule."
+ },
+ {
+  "domain": "ha2_ausbildungsplan",
+  "front": "Lernfeld",
+  "back": "Gliederungseinheit des Rahmenlehrplans, ausgerichtet an einer beruflichen Handlungssituation statt an einem klassischen Schulfach."
+ },
+ {
+  "domain": "ha2_ausbildungsplan",
+  "front": "Standardberufsbildpositionen",
+  "back": "Pflichtpositionen in allen modernisierten Ausbildungsordnungen, zum Beispiel Organisation des Ausbildungsbetriebs, Arbeitssicherheit, Umweltschutz und Nachhaltigkeit, digitalisierte Arbeitswelt."
+ },
+ {
+  "domain": "ha2_ausbildungsplan",
+  "front": "Ausbildungsberufsbild",
+  "back": "Teil der Ausbildungsordnung: Es nennt die Fertigkeiten, Kenntnisse und Fähigkeiten, die mindestens Gegenstand der Ausbildung sind."
+ },
+ {
+  "domain": "ha2_ausbildungsplan",
+  "front": "Zwischenprüfung: Wirkung",
+  "back": "Dient der Feststellung des Ausbildungsstands. Die Teilnahme ist Zulassungsvoraussetzung zur Abschlussprüfung, das Ergebnis geht nicht in die Abschlussnote ein."
+ },
+ {
+  "domain": "ha2_ausbildungsplan",
+  "front": "Wer beschließt die Prüfungsordnung der Kammer?",
+  "back": "Der Berufsbildungsausschuss der zuständigen Stelle."
+ },
+ {
+  "domain": "ha2_ausbildungsplan",
+  "front": "Welche Aufgaben hat die zuständige Stelle?",
+  "back": "Sie überwacht die Ausbildung, berät Betriebe und Auszubildende, trägt Verträge ein, prüft die Eignung und nimmt Prüfungen ab."
+ },
+ {
+  "domain": "ha2_ausbildungsplan",
+  "front": "Sachliche und zeitliche Gliederung",
+  "back": "Sachlich: was gelernt wird. Zeitlich: wann und wie lange. Beides gehört zum Ausbildungsplan und zur Vertragsniederschrift."
+ },
+ {
+  "domain": "ha2_ausbildungsplan",
+  "front": "Versetzungsplan",
+  "back": "Übersicht, in welcher Abteilung der Auszubildende wann, wie lange und bei welchem Ausbilder lernt."
+ },
+ {
+  "domain": "ha2_ausbildungsplan",
+  "front": "Geschäftsprozessorientierung",
+  "back": "Lernen entlang realer Abläufe, zum Beispiel vom Kundenauftrag bis zur Rechnung, damit berufliche Handlungskompetenz entsteht."
+ },
+ {
+  "domain": "ha2_ausbildungsplan",
+  "front": "Berufliche Handlungsfähigkeit",
+  "back": "Ziel der Berufsausbildung: Fertigkeiten, Kenntnisse und Fähigkeiten selbstständig in wechselnden Arbeitssituationen anwenden können."
+ },
+ {
+  "domain": "ha2_ausbildungsplan",
+  "front": "Was tun, wenn dem Betrieb ein Pflichtinhalt fehlt?",
+  "back": "Ergänzende Vermittlung in einem Partnerbetrieb (Verbund) oder in überbetrieblichen Lehrgängen. Weglassen ist nicht zulässig."
+ },
+ {
+  "domain": "ha2_ausbildungsplan",
+  "front": "Dürfen Betriebe mehr als die Mindestinhalte vermitteln?",
+  "back": "Ja. Die Ausbildungsordnung nennt Mindestanforderungen, Zusätzliches ist möglich, solange die Pflichtinhalte vollständig vermittelt werden."
+ },
+ {
+  "domain": "ha2_ausbildungsplan",
+  "front": "Jugendliche in nicht anerkannten Berufen",
+  "back": "Grundsätzlich nicht erlaubt. Jugendliche dürfen nur in anerkannten Ausbildungsberufen ausgebildet werden."
+ },
+ {
+  "domain": "ha2_ausbildungsplan",
+  "front": "Wer wirkt an Ausbildungsordnungen mit?",
+  "back": "Sachverständige der Sozialpartner, das Bundesinstitut für Berufsbildung und der Bund."
+ },
+ {
+  "domain": "ha2_ausbildungsplan",
+  "front": "Ausbildungsnachweis (Berichtsheft)",
+  "back": "Dokumentiert den tatsächlichen Ausbildungsverlauf. Ordnungsgemäße Führung ist Zulassungsvoraussetzung zur Abschlussprüfung."
+ },
+ {
+  "domain": "ha2_ausbildungsplan",
+  "front": "Richtziel, Grobziel, Feinziel",
+  "back": "Von allgemein zu konkret: Richtziel (allgemeine Absicht), Grobziel (Themenbereich), Feinziel (beobachtbares, überprüfbares Verhalten)."
+ },
+ {
+  "domain": "ha2_ausbildungsplan",
+  "front": "Plan laufend anpassen",
+  "back": "Soll-Ist-Abgleich und Anpassung bei Änderungen von Inhalten, Personal oder Auftragslage, ohne Pflichtinhalte zu verlieren."
+ },
+ {
+  "domain": "ha2_ausbildungsplan",
+  "front": "Eignung der Ausbildungsstätte (§ 27 BBiG)",
+  "back": "Art und Einrichtung der Stätte müssen die Ausbildung ermöglichen, und die Zahl der Auszubildenden muss in angemessenem Verhältnis zur Zahl der Fachkräfte stehen."
+ },
+ {
+  "domain": "ha2_ausbildungsplan",
+  "front": "Welche Rolle hat der Betriebsrat bei der Berufsbildung?",
+  "back": "Nach dem Betriebsverfassungsgesetz hat er Beratungs- und Mitbestimmungsrechte bei Maßnahmen der betrieblichen Berufsbildung."
+ },
+ {
+  "domain": "ha2_mitbestimmung_kooperation",
+  "front": "Ab wie vielen ständig wahlberechtigten Arbeitnehmern kann ein Betriebsrat gewählt werden?",
+  "back": "Ab fünf, von denen drei wählbar sein müssen (§ 1 BetrVG)."
+ },
+ {
+  "domain": "ha2_mitbestimmung_kooperation",
+  "front": "Voraussetzungen für eine JAV?",
+  "back": "Es besteht ein Betriebsrat, und es sind mindestens fünf Arbeitnehmer unter 18 Jahren oder zu ihrer Berufsausbildung Beschäftigte beschäftigt, unabhängig vom Alter."
+ },
+ {
+  "domain": "ha2_mitbestimmung_kooperation",
+  "front": "Wer ist bei der JAV-Wahl wahlberechtigt und wer wählbar?",
+  "back": "Wahlberechtigt: Arbeitnehmer unter 18 und alle zur Berufsausbildung Beschäftigten. Wählbar: Arbeitnehmer unter 25 und alle zur Berufsausbildung Beschäftigten."
+ },
+ {
+  "domain": "ha2_mitbestimmung_kooperation",
+  "front": "Amtszeit der JAV",
+  "back": "Zwei Jahre, die regelmäßigen Wahlen finden alle zwei Jahre statt."
+ },
+ {
+  "domain": "ha2_mitbestimmung_kooperation",
+  "front": "Was regelt § 98 BetrVG?",
+  "back": "Das Mitbestimmungsrecht des Betriebsrats bei der Durchführung betrieblicher Berufsbildung und bei der Bestellung von Ausbildern."
+ },
+ {
+  "domain": "ha2_mitbestimmung_kooperation",
+  "front": "Was kann der Betriebsrat tun, wenn ein Ausbilder ungeeignet ist?",
+  "back": "Er kann der Bestellung widersprechen oder die Abberufung verlangen (§ 98 Abs. 2 BetrVG)."
+ },
+ {
+  "domain": "ha2_mitbestimmung_kooperation",
+  "front": "Was regelt § 96 BetrVG?",
+  "back": "Der Arbeitgeber ermittelt auf Verlangen den Berufsbildungsbedarf und berät darüber mit dem Betriebsrat."
+ },
+ {
+  "domain": "ha2_mitbestimmung_kooperation",
+  "front": "Beteiligung des Betriebsrats bei Einstellungen",
+  "back": "In Unternehmen mit mehr als 20 wahlberechtigten Arbeitnehmern ist vor jeder Einstellung die Zustimmung des Betriebsrats einzuholen (§ 99 BetrVG)."
+ },
+ {
+  "domain": "ha2_mitbestimmung_kooperation",
+  "front": "Kündigung und Betriebsrat",
+  "back": "Der Betriebsrat ist vor jeder Kündigung anzuhören, sonst ist sie unwirksam (§ 102 BetrVG)."
+ },
+ {
+  "domain": "ha2_mitbestimmung_kooperation",
+  "front": "Interessenvertretung im öffentlichen Dienst",
+  "back": "Der Personalrat nach Bundes- oder Landespersonalvertretungsgesetz."
+ },
+ {
+  "domain": "ha2_mitbestimmung_kooperation",
+  "front": "Interessenvertretung in kirchlichen Einrichtungen",
+  "back": "Mitarbeitervertretung nach kirchlichem Recht, das BetrVG gilt dort nicht."
+ },
+ {
+  "domain": "ha2_mitbestimmung_kooperation",
+  "front": "Ansprechpartner der Kammer für Ausbildungsfragen",
+  "back": "Der Ausbildungsberater der zuständigen Stelle, er berät und überwacht die Ausbildung (§ 76 BBiG)."
+ },
+ {
+  "domain": "ha2_mitbestimmung_kooperation",
+  "front": "Zusammensetzung des Berufsbildungsausschusses",
+  "back": "Je sechs Beauftragte der Arbeitgeber und der Arbeitnehmer und sechs Lehrkräfte berufsbildender Schulen mit beratender Stimme (§ 77 BBiG)."
+ },
+ {
+  "domain": "ha2_mitbestimmung_kooperation",
+  "front": "Aufgaben der JAV (§ 70 BetrVG)",
+  "back": "Die JAV beantragt Maßnahmen für Jugendliche und Auszubildende beim Betriebsrat, überwacht geltende Schutzvorschriften und nimmt Anregungen der Jugendlichen entgegen."
+ },
+ {
+  "domain": "ha2_mitbestimmung_kooperation",
+  "front": "Berufsschule und JArbSchG: vor 9 Uhr",
+  "back": "Vor einem Unterricht, der vor 9:00 Uhr beginnt, dürfen Jugendliche nicht beschäftigt werden."
+ },
+ {
+  "domain": "ha2_mitbestimmung_kooperation",
+  "front": "Berufsschultag über fünf Unterrichtsstunden bei Jugendlichen",
+  "back": "Einmal wöchentlich darf an diesem Tag nicht mehr im Betrieb beschäftigt werden, angerechnet wird die durchschnittliche tägliche Arbeitszeit."
+ },
+ {
+  "domain": "ha2_mitbestimmung_kooperation",
+  "front": "Freistellung vor der schriftlichen Abschlussprüfung",
+  "back": "Für Prüfungen und den Arbeitstag unmittelbar vor der schriftlichen Abschlussprüfung ist freizustellen (§ 15 BBiG)."
+ },
+ {
+  "domain": "ha2_mitbestimmung_kooperation",
+  "front": "Unterweisung Jugendlicher über Gefahren",
+  "back": "Vor Beginn der Beschäftigung, bei wesentlichen Änderungen und danach mindestens halbjährlich (§ 29 JArbSchG)."
+ },
+ {
+  "domain": "ha2_mitbestimmung_kooperation",
+  "front": "Wer überwacht im Betrieb die Einhaltung der Ausbildungsvorschriften?",
+  "back": "Die zuständige Stelle (IHK) überwacht die Ausbildung und berät die Ausbildenden. Der Betriebsrat achtet nach BetrVG zusätzlich darauf, dass Gesetze und Verordnungen zugunsten der Auszubildenden eingehalten werden."
+ },
+ {
+  "domain": "ha2_mitbestimmung_kooperation",
+  "front": "Ausbildungsbegleitende Hilfen (abH)",
+  "back": "Förderung der Agentur für Arbeit mit Stützunterricht und sozialpädagogischer Begleitung bei Lernschwierigkeiten."
+ },
+ {
+  "domain": "ha2_mitbestimmung_kooperation",
+  "front": "Aufgaben der Agentur für Arbeit in der Ausbildung",
+  "back": "Berufsberatung, Ausbildungsvermittlung und Förderangebote wie ausbildungsbegleitende Hilfen."
+ },
+ {
+  "domain": "ha2_mitbestimmung_kooperation",
+  "front": "Teilnahme der JAV an Betriebsratssitzungen",
+  "back": "Die JAV darf zu allen Betriebsratssitzungen einen Vertreter entsenden. Stimmrecht besteht bei Beschlüssen, die überwiegend Jugendliche und Auszubildende betreffen (§ 67 BetrVG)."
+ },
+ {
+  "domain": "ha2_mitbestimmung_kooperation",
+  "front": "Schlichtungsausschuss der Kammer",
+  "back": "Bei Streit aus dem Ausbildungsverhältnis muss er vor einer Klage vor dem Arbeitsgericht angerufen werden, wenn er besteht (§ 111 Abs. 2 ArbGG)."
+ },
+ {
+  "domain": "ha2_mitbestimmung_kooperation",
+  "front": "Beschwerderecht des Auszubildenden",
+  "back": "Er darf sich beim Betrieb beschweren und ein Betriebsratsmitglied hinzuziehen, ohne Nachteile (§ 84 BetrVG)."
+ },
+ {
+  "domain": "ha2_mitbestimmung_kooperation",
+  "front": "Weiterbeschäftigung von JAV-Mitgliedern",
+  "back": "Verlangen sie innerhalb der letzten drei Monate vor Ausbildungsende schriftlich die Weiterbeschäftigung, gilt unter bestimmten Voraussetzungen ein unbefristetes Arbeitsverhältnis als begründet (§ 78a BetrVG)."
+ },
+ {
+  "domain": "ha2_auswahl_vielfalt",
+  "front": "Welche Merkmale schützt das AGG?",
+  "back": "Rasse und ethnische Herkunft, Geschlecht, Religion oder Weltanschauung, Behinderung, Alter und sexuelle Identität."
+ },
+ {
+  "domain": "ha2_auswahl_vielfalt",
+  "front": "Frist für AGG-Ansprüche?",
+  "back": "Schriftliche Geltendmachung innerhalb von zwei Monaten nach Zugang der Ablehnung."
+ },
+ {
+  "domain": "ha2_auswahl_vielfalt",
+  "front": "Maximale Entschädigung bei Nichteinstellung ohne Bestgeeignete?",
+  "back": "Bis zu drei Monatsgehälter, ein Einstellungsanspruch besteht nicht."
+ },
+ {
+  "domain": "ha2_auswahl_vielfalt",
+  "front": "Recht zur Lüge",
+  "back": "Bei unzulässigen Fragen, etwa nach Schwangerschaft, darf die Bewerberin falsch antworten, ohne dass der Vertrag anfechtbar ist."
+ },
+ {
+  "domain": "ha2_auswahl_vielfalt",
+  "front": "Strukturiertes Interview",
+  "back": "Alle Bewerber erhalten dieselben vorab festgelegten Fragen, was Vergleichbarkeit und Fairness erhöht."
+ },
+ {
+  "domain": "ha2_auswahl_vielfalt",
+  "front": "Halo-Effekt",
+  "back": "Ein auffälliges Merkmal überstrahlt die gesamte Beurteilung der Person."
+ },
+ {
+  "domain": "ha2_auswahl_vielfalt",
+  "front": "Ähnlichkeitseffekt",
+  "back": "Menschen, die dem Beurteilenden ähneln, werden besser bewertet."
+ },
+ {
+  "domain": "ha2_auswahl_vielfalt",
+  "front": "Recency-Effekt",
+  "back": "Das zuletzt Gehörte oder Gesehene wirkt am stärksten nach."
+ },
+ {
+  "domain": "ha2_auswahl_vielfalt",
+  "front": "Validität eines Tests",
+  "back": "Der Test misst tatsächlich das Merkmal, für das er eingesetzt wird."
+ },
+ {
+  "domain": "ha2_auswahl_vielfalt",
+  "front": "Objektivität eines Tests",
+  "back": "Das Ergebnis hängt nicht von der Person ab, die den Test durchführt oder auswertet."
+ },
+ {
+  "domain": "ha2_auswahl_vielfalt",
+  "front": "Erstuntersuchung nach JArbSchG",
+  "back": "Jugendliche brauchen vor Beginn eine ärztliche Bescheinigung, die höchstens 14 Monate alt ist."
+ },
+ {
+  "domain": "ha2_auswahl_vielfalt",
+  "front": "Mindestvoraussetzung für Jugendliche bei Ausbildungsbeginn?",
+  "back": "Erfüllte Vollzeitschulpflicht, Beschäftigung ab 15 Jahren möglich."
+ },
+ {
+  "domain": "ha2_auswahl_vielfalt",
+  "front": "Einstiegsqualifizierung",
+  "back": "Betriebliches Langzeitpraktikum von vier bis zwölf Monaten zur Vorbereitung auf eine Ausbildung."
+ },
+ {
+  "domain": "ha2_auswahl_vielfalt",
+  "front": "Nachteilsausgleich in der Prüfung",
+  "back": "Angepasste Prüfungsbedingungen für Menschen mit Behinderung, die Anforderungen bleiben gleich."
+ },
+ {
+  "domain": "ha2_auswahl_vielfalt",
+  "front": "Fachpraktikerausbildung",
+  "back": "Besondere Ausbildung für Menschen, für die eine anerkannte Ausbildung wegen Art oder Schwere der Behinderung nicht in Frage kommt."
+ },
+ {
+  "domain": "ha2_auswahl_vielfalt",
+  "front": "Mittelbare Benachteiligung (AGG)",
+  "back": "Scheinbar neutrale Vorschriften oder Kriterien benachteiligen Personen wegen eines geschützten Merkmals, sofern sie nicht sachlich gerechtfertigt sind."
+ },
+ {
+  "domain": "ha2_auswahl_vielfalt",
+  "front": "Ausbildungsbegleitende Hilfen",
+  "back": "Fördermaßnahme der Agentur für Arbeit mit Nachhilfe und sozialpädagogischer Begleitung."
+ },
+ {
+  "domain": "ha2_auswahl_vielfalt",
+  "front": "Beweislast im AGG",
+  "back": "Bei Indizien muss der Arbeitgeber beweisen, dass keine Benachteiligung vorlag."
+ },
+ {
+  "domain": "ha2_auswahl_vielfalt",
+  "front": "Anonymisierte Bewerbung",
+  "back": "Name, Foto und Alter werden ausgeblendet, damit die Vorauswahl nach Eignung erfolgt."
+ },
+ {
+  "domain": "ha2_auswahl_vielfalt",
+  "front": "Einladungspflicht öffentlicher Arbeitgeber",
+  "back": "Schwerbehinderte Bewerber sind einzuladen, es sei denn, die Eignung fehlt offensichtlich."
+ },
+ {
+  "domain": "ha2_auswahl_vielfalt",
+  "front": "Diversity Management",
+  "back": "Wertschätzender Umgang mit Unterschieden als betriebliche Ressource."
+ },
+ {
+  "domain": "ha2_auswahl_vielfalt",
+  "front": "Zulässige Gesundheitsfrage",
+  "back": "Nur wenn die Gesundheit für die konkrete Tätigkeit wesentlich ist, etwa Mehlstauballergie bei Bäckern."
+ },
+ {
+  "domain": "ha2_auswahl_vielfalt",
+  "front": "Wer schließt den Ausbildungsvertrag?",
+  "back": "Der Ausbildende als Vertragspartner, nicht der Ausbilder."
+ },
+ {
+  "domain": "ha2_auswahl_vielfalt",
+  "front": "Datenschutz bei Bewerbungen",
+  "back": "Daten dürfen nur im Umfang verarbeitet werden, der für die Einstellungsentscheidung erforderlich ist."
+ },
+ {
+  "domain": "ha2_auswahl_vielfalt",
+  "front": "Assessment-Center",
+  "back": "Mehrere Beobachter beurteilen Bewerber in mehreren Übungen und senken so Beurteilungsfehler."
+ },
+ {
+  "domain": "ha2_vertrag_recht",
+  "front": "Mindestinhalte der Niederschrift",
+  "back": "Art, sachliche und zeitliche Gliederung und Ziel der Ausbildung, Beginn und Dauer, Ausbildungsstätte, tägliche Arbeitszeit, Probezeit, Vergütung, Urlaub, Kündigungsvoraussetzungen und Hinweis auf Tarifverträge."
+ },
+ {
+  "domain": "ha2_vertrag_recht",
+  "front": "Frist zur Aushändigung der Niederschrift",
+  "back": "Unverzüglich nach Vertragsschluss, spätestens vor Beginn der Ausbildung, in Textform."
+ },
+ {
+  "domain": "ha2_vertrag_recht",
+  "front": "Wer unterschreibt bei Minderjährigen?",
+  "back": "Ausbildender, Auszubildender und die gesetzlichen Vertreter, meist die Eltern."
+ },
+ {
+  "domain": "ha2_vertrag_recht",
+  "front": "Nichtige Vertragsklauseln",
+  "back": "Nichtig sind Vertragsstrafen, Schadensersatz-Pauschalen, Ausschluss von Schadensersatz und Beschränkungen der Berufsausübung nach der Ausbildung."
+ },
+ {
+  "domain": "ha2_vertrag_recht",
+  "front": "Ausnahme vom Wettbewerbsverbot",
+  "back": "Eine Abrede über ein Weiterarbeitsverhältnis darf frühestens in den letzten sechs Monaten der Ausbildung geschlossen werden."
+ },
+ {
+  "domain": "ha2_vertrag_recht",
+  "front": "Eintragung des Vertrags",
+  "back": "Der Ausbildende beantragt sie unverzüglich bei der zuständigen Stelle, die den Vertrag in das Verzeichnis der Berufsausbildungsverhältnisse einträgt."
+ },
+ {
+  "domain": "ha2_vertrag_recht",
+  "front": "Ausbildungsvergütung: Anforderungen",
+  "back": "Angemessen und mit fortschreitender Ausbildung, mindestens jährlich, ansteigend, mindestens in Höhe der gesetzlichen Mindestausbildungsvergütung."
+ },
+ {
+  "domain": "ha2_vertrag_recht",
+  "front": "Mehrarbeit eines Auszubildenden",
+  "back": "Besonders zu vergüten oder durch Freizeit auszugleichen."
+ },
+ {
+  "domain": "ha2_vertrag_recht",
+  "front": "Vergütung bei Krankheit",
+  "back": "Bis zu sechs Wochen Fortzahlung bei unverschuldeter Arbeitsunfähigkeit."
+ },
+ {
+  "domain": "ha2_vertrag_recht",
+  "front": "Wer stellt die Ausbildungsmittel?",
+  "back": "Der Ausbildende, kostenlos, soweit sie für Ausbildung und Prüfung im Betrieb erforderlich sind."
+ },
+ {
+  "domain": "ha2_vertrag_recht",
+  "front": "Ausbildungsfremde Tätigkeiten",
+  "back": "Nur zulässig, wenn sie dem Ausbildungszweck dienen und den körperlichen Kräften der Auszubildenden angemessen sind."
+ },
+ {
+  "domain": "ha2_vertrag_recht",
+  "front": "Wer ist Jugendlicher nach dem JArbSchG?",
+  "back": "Wer 15, aber noch nicht 18 Jahre alt ist. Unter 15 gilt man als Kind."
+ },
+ {
+  "domain": "ha2_vertrag_recht",
+  "front": "Arbeitszeit Jugendlicher",
+  "back": "Höchstens 8 Stunden täglich und 40 Stunden wöchentlich, in der Regel an fünf Tagen."
+ },
+ {
+  "domain": "ha2_vertrag_recht",
+  "front": "Pausen Jugendlicher",
+  "back": "30 Minuten bei mehr als 4,5 bis 6 Stunden, 60 Minuten bei mehr als 6 Stunden. Jede Pause dauert mindestens 15 Minuten."
+ },
+ {
+  "domain": "ha2_vertrag_recht",
+  "front": "Ruhezeit und Nachtruhe Jugendlicher",
+  "back": "Mindestens 12 Stunden Ruhezeit. Nachtruhe 20 bis 6 Uhr, mit Ausnahmen etwa in Gastronomie und Bäckerei."
+ },
+ {
+  "domain": "ha2_vertrag_recht",
+  "front": "Mindesturlaub Jugendlicher",
+  "back": "30 Werktage unter 16 Jahren, 27 unter 17, 25 unter 18. Maßgeblich ist das Alter zu Beginn des Kalenderjahres."
+ },
+ {
+  "domain": "ha2_vertrag_recht",
+  "front": "Erstuntersuchung",
+  "back": "Vor Beschäftigungsbeginn ist eine ärztliche Bescheinigung vorzulegen, die nicht älter als 14 Monate ist."
+ },
+ {
+  "domain": "ha2_vertrag_recht",
+  "front": "Nachuntersuchung",
+  "back": "Ein Jahr nach Aufnahme der Beschäftigung. Ohne Bescheinigung darf der Jugendliche nicht weiterbeschäftigt werden."
+ },
+ {
+  "domain": "ha2_vertrag_recht",
+  "front": "Berufsschultag über fünf Stunden",
+  "back": "Freistellung und Anrechnung mit 8 Stunden auf die Arbeitszeit, einmal wöchentlich."
+ },
+ {
+  "domain": "ha2_vertrag_recht",
+  "front": "Berufsschulblock",
+  "back": "Mindestens 25 Unterrichtsstunden an mindestens fünf Tagen: ganze Woche freigestellt, 40 Stunden angerechnet."
+ },
+ {
+  "domain": "ha2_vertrag_recht",
+  "front": "Beschäftigungsverbot vor der Schule",
+  "back": "Vor einem Unterricht, der vor 9 Uhr beginnt, dürfen Jugendliche nicht beschäftigt werden."
+ },
+ {
+  "domain": "ha2_vertrag_recht",
+  "front": "Verbotene Arbeiten für Jugendliche",
+  "back": "Akkordarbeit, tempoabhängige Arbeit und gefährliche Arbeiten. Ausnahmen für über 16-Jährige nur zur Erreichung des Ausbildungsziels unter Aufsicht."
+ },
+ {
+  "domain": "ha2_vertrag_recht",
+  "front": "Auslandsanteil der Ausbildung",
+  "back": "Bis zu einem Viertel der in der Ausbildungsordnung festgelegten Dauer, wenn es dem Ausbildungsziel dient."
+ },
+ {
+  "domain": "ha2_vertrag_recht",
+  "front": "Vergütung im Ausland",
+  "back": "Der Ausbildungsvertrag besteht fort und die Vergütung wird weitergezahlt."
+ },
+ {
+  "domain": "ha2_vertrag_recht",
+  "front": "Förderung von Auslandsaufenthalten",
+  "back": "Das EU-Programm Erasmus+ unterstützt Lernmobilität in der Berufsbildung, der Europass Mobilität dokumentiert sie."
+ },
+ {
+  "domain": "ha3_lernkultur_feedback",
+  "front": "Vier Seiten einer Nachricht (Schulz von Thun)",
+  "back": "Sachinhalt, Selbstoffenbarung, Beziehung und Appell."
+ },
+ {
+  "domain": "ha3_lernkultur_feedback",
+  "front": "Beobachtung versus Bewertung im Feedback",
+  "back": "Eine Beobachtung beschreibt, was wahrnehmbar ist. Eine Bewertung enthält ein Urteil über die Person oder das Verhalten."
+ },
+ {
+  "domain": "ha3_lernkultur_feedback",
+  "front": "Feedbackregeln: Zeitpunkt",
+  "back": "Möglichst zeitnah nach dem beobachteten Verhalten."
+ },
+ {
+  "domain": "ha3_lernkultur_feedback",
+  "front": "Feedbackregeln: Ort",
+  "back": "Kritik unter vier Augen, Lob darf auch vor anderen erfolgen, wenn der Auszubildende dies mag."
+ },
+ {
+  "domain": "ha3_lernkultur_feedback",
+  "front": "Ich-Botschaft",
+  "back": "Aussage über die eigene Wahrnehmung und Wirkung, ohne Beschuldigung, zum Beispiel \"Ich habe bemerkt, dass ...\"."
+ },
+ {
+  "domain": "ha3_lernkultur_feedback",
+  "front": "Sandwich-Methode",
+  "back": "Positive Rückmeldung, dann Kritik, dann ermutigender Abschluss."
+ },
+ {
+  "domain": "ha3_lernkultur_feedback",
+  "front": "Intrinsische Motivation",
+  "back": "Antrieb aus dem Interesse an der Tätigkeit selbst, etwa Neugier oder Freude am Können."
+ },
+ {
+  "domain": "ha3_lernkultur_feedback",
+  "front": "Extrinsische Motivation",
+  "back": "Antrieb durch äußere Anreize wie Lob, Geld oder Vermeidung von Strafen."
+ },
+ {
+  "domain": "ha3_lernkultur_feedback",
+  "front": "Zwei-Faktoren-Theorie nach Herzberg",
+  "back": "Hygienefaktoren verhindern Unzufriedenheit, Motivatoren wie Anerkennung und Verantwortung fördern Zufriedenheit."
+ },
+ {
+  "domain": "ha3_lernkultur_feedback",
+  "front": "Stufen der Bedürfnispyramide nach Maslow",
+  "back": "Physiologische Bedürfnisse, Sicherheit, soziale Bedürfnisse, Wertschätzung, Selbstverwirklichung."
+ },
+ {
+  "domain": "ha3_lernkultur_feedback",
+  "front": "Selbstbestimmungstheorie: drei Grundbedürfnisse",
+  "back": "Autonomie, Kompetenzerleben und soziale Eingebundenheit."
+ },
+ {
+  "domain": "ha3_lernkultur_feedback",
+  "front": "Pygmalion-Effekt",
+  "back": "Erwartungen beeinflussen Verhalten und Leistung, hohe Erwartungen können Leistung fördern."
+ },
+ {
+  "domain": "ha3_lernkultur_feedback",
+  "front": "Metakommunikation",
+  "back": "Gespräch über die Kommunikation selbst, etwa darüber, wie man miteinander redet. Es hilft, wiederkehrende Missverständnisse zu klären."
+ },
+ {
+  "domain": "ha3_lernkultur_feedback",
+  "front": "Johari-Fenster: blinder Fleck",
+  "back": "Verhalten, das andere an mir wahrnehmen, ich selbst aber nicht. Feedback verkleinert ihn."
+ },
+ {
+  "domain": "ha3_lernkultur_feedback",
+  "front": "Grundhaltungen nach Carl Rogers",
+  "back": "Wertschätzung, Empathie und Echtheit."
+ },
+ {
+  "domain": "ha3_lernkultur_feedback",
+  "front": "Gewaltfreie Kommunikation: vier Schritte",
+  "back": "Beobachtung, Gefühl, Bedürfnis, Bitte."
+ },
+ {
+  "domain": "ha3_lernkultur_feedback",
+  "front": "Aktives Zuhören",
+  "back": "Das Gehörte mit eigenen Worten zusammenfassen und nachfragen, um Verständnis zu sichern."
+ },
+ {
+  "domain": "ha3_lernkultur_feedback",
+  "front": "SMART-Ziele",
+  "back": "Spezifisch, messbar, attraktiv oder akzeptiert, realistisch, terminiert."
+ },
+ {
+  "domain": "ha3_lernkultur_feedback",
+  "front": "Flow",
+  "back": "Zustand hoher Konzentration, wenn Anforderung und Können im Gleichgewicht stehen."
+ },
+ {
+  "domain": "ha3_lernkultur_feedback",
+  "front": "Fehlerkultur",
+  "back": "Offener Umgang mit Fehlern als Lernchance, ohne Beschämung."
+ },
+ {
+  "domain": "ha3_lernkultur_feedback",
+  "front": "Vorbildfunktion des Ausbilders",
+  "back": "Auszubildende lernen durch Beobachtung, daher prägen Haltung und Verhalten des Ausbilders die Lernkultur."
+ },
+ {
+  "domain": "ha3_lernkultur_feedback",
+  "front": "Selbstwirksamkeit",
+  "back": "Die Überzeugung, eine Aufgabe aus eigener Kraft bewältigen zu können, gestärkt durch Erfolgserlebnisse."
+ },
+ {
+  "domain": "ha3_lernkultur_feedback",
+  "front": "Merkmale guten Lobs",
+  "back": "Konkret, zeitnah, ehrlich und auf das Verhalten bezogen."
+ },
+ {
+  "domain": "ha3_lernkultur_feedback",
+  "front": "Rolle des Ausbilders als Lernbegleiter",
+  "back": "Er unterstützt Lernprozesse, gibt Rückmeldung und traut Auszubildenden Eigenverantwortung zu."
+ },
+ {
+  "domain": "ha3_lernkultur_feedback",
+  "front": "Korrumpierungseffekt",
+  "back": "Äußere Belohnungen können vorhandene intrinsische Motivation schwächen."
+ },
+ {
+  "domain": "ha3_probezeit",
+  "front": "Dauer der Probezeit",
+  "back": "Mindestens ein Monat, höchstens vier Monate. Sie beginnt mit dem Ausbildungsbeginn."
+ },
+ {
+  "domain": "ha3_probezeit",
+  "front": "Kündigung in der Probezeit",
+  "back": "Für beide Seiten jederzeit, ohne Frist und ohne Angabe von Gründen, aber schriftlich."
+ },
+ {
+  "domain": "ha3_probezeit",
+  "front": "Kündigung nach der Probezeit: Betrieb",
+  "back": "Nur aus wichtigem Grund ohne Frist, innerhalb von zwei Wochen nach Kenntnis der Tatsachen, mit schriftlicher Angabe der Gründe."
+ },
+ {
+  "domain": "ha3_probezeit",
+  "front": "Kündigung nach der Probezeit: Auszubildende",
+  "back": "Mit vier Wochen Frist, wenn die Ausbildung aufgegeben oder ein anderer Beruf erlernt werden soll. Der Grund ist anzugeben."
+ },
+ {
+  "domain": "ha3_probezeit",
+  "front": "Form der Kündigung",
+  "back": "Schriftlich mit eigenhändiger Unterschrift. E-Mail oder Messenger genügen nicht."
+ },
+ {
+  "domain": "ha3_probezeit",
+  "front": "Kündigung bei Minderjährigen",
+  "back": "Sie muss den gesetzlichen Vertretern, meist den Eltern, zugehen."
+ },
+ {
+  "domain": "ha3_probezeit",
+  "front": "Mutterschutz und Probezeit",
+  "back": "Das Kündigungsverbot bei Schwangerschaft gilt auch in der Probezeit, wenn der Betrieb die Schwangerschaft kennt oder sie rechtzeitig mitgeteilt wird."
+ },
+ {
+  "domain": "ha3_probezeit",
+  "front": "Betriebsrat und Kündigung",
+  "back": "Der Betriebsrat ist vor jeder Kündigung anzuhören, auch in der Probezeit. Ohne Anhörung ist die Kündigung unwirksam."
+ },
+ {
+  "domain": "ha3_probezeit",
+  "front": "Zweck der Probezeit",
+  "back": "Beide Seiten prüfen, ob Ausbildung, Auszubildende und Betrieb zusammenpassen."
+ },
+ {
+  "domain": "ha3_probezeit",
+  "front": "Vergütung in der Probezeit",
+  "back": "Die vereinbarte Vergütung wird voll gezahlt, Berufsschule und Freistellung gelten vom ersten Tag."
+ },
+ {
+  "domain": "ha3_probezeit",
+  "front": "Neuer Ausbildungsbetrieb",
+  "back": "Ein neuer Ausbildungsvertrag mit einem anderen Ausbildenden beginnt mit einer eigenen Probezeit."
+ },
+ {
+  "domain": "ha3_probezeit",
+  "front": "Aufhebungsvertrag",
+  "back": "Einvernehmliche Beendigung, jederzeit schriftlich möglich, auch nach der Probezeit."
+ },
+ {
+  "domain": "ha3_probezeit",
+  "front": "Zwei-Wochen-Frist",
+  "back": "Die Kündigung aus wichtigem Grund muss innerhalb von zwei Wochen nach Kenntnis der maßgeblichen Tatsachen erklärt werden."
+ },
+ {
+  "domain": "ha3_probezeit",
+  "front": "Probezeitgespräch",
+  "back": "Rückmeldung zu Stärken und Entwicklungsfeldern, gemeinsame Ziele für die restliche Probezeit. Kein Kündigungsgespräch."
+ },
+ {
+  "domain": "ha3_probezeit",
+  "front": "Schlichtungsausschuss",
+  "back": "Bei Streit vor einer Klage vor dem Arbeitsgericht ist, wo gebildet, der Schlichtungsausschuss der zuständigen Stelle anzurufen."
+ },
+ {
+  "domain": "ha3_lernaufgaben",
+  "front": "Vollständige Handlung",
+  "back": "Informieren, Planen, Entscheiden, Ausführen, Kontrollieren, Bewerten."
+ },
+ {
+  "domain": "ha3_lernaufgaben",
+  "front": "Lern- und Arbeitsaufgabe",
+  "back": "Realer Arbeitsauftrag, der mit einem Lernziel aus dem Ausbildungsplan verbunden ist."
+ },
+ {
+  "domain": "ha3_lernaufgaben",
+  "front": "Handlungskompetenz",
+  "back": "Fähigkeit, in beruflichen Situationen fachlich, sozial und selbstständig sachgerecht zu handeln, Ausbildungsziel nach BBiG."
+ },
+ {
+  "domain": "ha3_lernaufgaben",
+  "front": "Lerninsel",
+  "back": "Abgegrenzter Arbeitsbereich im Betrieb, in dem Azubis weitgehend selbstständig lernen."
+ },
+ {
+  "domain": "ha3_lernaufgaben",
+  "front": "Juniorfirma",
+  "back": "Von Azubis selbst geführte Mini-Firma mit realen Kunden und Aufträgen."
+ },
+ {
+  "domain": "ha3_lernaufgaben",
+  "front": "Leittextmethode",
+  "back": "Schriftliche Leitfragen und Arbeitspläne führen durch das selbstständige Erarbeiten eines Auftrags."
+ },
+ {
+  "domain": "ha3_lernaufgaben",
+  "front": "Projektmethode",
+  "back": "Größeres Vorhaben, das Azubis eigenverantwortlich planen, durchführen und präsentieren."
+ },
+ {
+  "domain": "ha3_lernaufgaben",
+  "front": "Methodenkompetenz",
+  "back": "Fähigkeit, Arbeitsschritte zu planen und Lösungswege systematisch zu wählen."
+ },
+ {
+  "domain": "ha3_lernaufgaben",
+  "front": "Sozialkompetenz",
+  "back": "Fähigkeit zu Zusammenarbeit, Kommunikation und Konfliktlösung."
+ },
+ {
+  "domain": "ha3_lernaufgaben",
+  "front": "Selbstkompetenz",
+  "back": "Eigenverantwortung, Zuverlässigkeit und Reflexionsfähigkeit."
+ },
+ {
+  "domain": "ha3_lernaufgaben",
+  "front": "Fachkompetenz",
+  "back": "Fachwissen und Fertigkeiten, mit denen berufliche Aufgaben sachgerecht erledigt werden."
+ },
+ {
+  "domain": "ha3_lernaufgaben",
+  "front": "Zone der nächsten Entwicklung",
+  "back": "Aufgaben knapp über dem aktuellen Können, die mit Hilfen gelingen."
+ },
+ {
+  "domain": "ha3_lernaufgaben",
+  "front": "Unterforderung",
+  "back": "Aufgaben unter dem Leistungsstand senken Motivation und Aufmerksamkeit."
+ },
+ {
+  "domain": "ha3_lernaufgaben",
+  "front": "Transfer",
+  "back": "Anwendung des Gelernten auf neue, ähnliche Situationen."
+ },
+ {
+  "domain": "ha3_lernaufgaben",
+  "front": "Ausbildungsfremde Tätigkeit",
+  "back": "Darf nur übertragen werden, wenn sie dem Ausbildungszweck dient und angemessen ist."
+ },
+ {
+  "domain": "ha3_lernaufgaben",
+  "front": "Ausbildungsnachweis",
+  "back": "Schriftlicher oder elektronischer Nachweis der Ausbildungsinhalte, den Azubis führen und Betrieb durchsieht."
+ },
+ {
+  "domain": "ha3_lernaufgaben",
+  "front": "Vier-Stufen-Methode",
+  "back": "Vorbereiten, Vormachen und Erklären, Nachmachen lassen, Üben und Kontrollieren."
+ },
+ {
+  "domain": "ha3_lernaufgaben",
+  "front": "Wann Lehrgespräch?",
+  "back": "Wenn Vorwissen vorhanden ist und Zusammenhänge gemeinsam erarbeitet werden sollen."
+ },
+ {
+  "domain": "ha3_lernaufgaben",
+  "front": "Reflexionsgespräch",
+  "back": "Azubi bewertet Vorgehen und Ergebnis selbst und leitet Verbesserungen ab."
+ },
+ {
+  "domain": "ha3_lernaufgaben",
+  "front": "Schwierigkeit steigern",
+  "back": "Aufgaben werden schrittweise komplexer, die Anleitung nimmt ab."
+ },
+ {
+  "domain": "ha3_lernaufgaben",
+  "front": "Lernzielstufen nach Bloom",
+  "back": "Kognitive Lernziele steigen von Wissen über Verstehen, Anwenden und Analysieren bis zum Beurteilen und Erschaffen an."
+ },
+ {
+  "domain": "ha3_lernaufgaben",
+  "front": "Operationalisierung von Lernzielen",
+  "back": "Umwandlung eines Ziels in eine konkrete, überprüfbare Handlung."
+ },
+ {
+  "domain": "ha3_lernaufgaben",
+  "front": "Beobachtungsbogen",
+  "back": "Strukturiertes Instrument, um Verhalten und Leistung für das Feedback festzuhalten."
+ },
+ {
+  "domain": "ha3_lernaufgaben",
+  "front": "Phase Kontrollieren",
+  "back": "Vergleich des Ergebnisses mit den Vorgaben und Zielen."
+ },
+ {
+  "domain": "ha3_lernaufgaben",
+  "front": "Phase Bewerten",
+  "back": "Reflexion von Ergebnis und Vorgehen, um künftig besser zu handeln."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Nennen Sie die vier Stufen der Vier-Stufen-Methode.",
+  "back": "Vorbereiten, Vormachen und Erklären, Nachmachen und Erklären lassen, Selbstständig üben lassen (mit Abschluss und Rückmeldung)."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Wofür eignet sich die Vier-Stufen-Methode besonders?",
+  "back": "Für das Erlernen von praktischen Tätigkeiten und Fertigkeiten, etwa Handgriffen oder Bedienvorgängen."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Was ist die Leittextmethode?",
+  "back": "Eine Methode des selbstständigen Lernens, bei der Auszubildende eine Aufgabe anhand von Leitfragen und Leittexten erarbeiten."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Phasen der Projektmethode (vollständige Handlung)?",
+  "back": "Informieren, Planen, Entscheiden, Ausführen, Kontrollieren, Bewerten."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Was kennzeichnet ein Rollenspiel?",
+  "back": "Teilnehmer übernehmen Rollen, erproben Verhalten in einer Situation und werten das Erlebte gemeinsam aus."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Was ist eine Fallstudie?",
+  "back": "Die Bearbeitung eines konkreten, beschriebenen Praxisfalls mit Analyse, Lösungssuche und Begründung."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Was ist ein Planspiel?",
+  "back": "Ein Spiel, das Entscheidungen in einer vereinfachten Wirklichkeit über mehrere Runden simuliert und Folgen sichtbar macht."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Was ist ein Lehrgespräch?",
+  "back": "Ein vom Ausbilder gelenktes Gespräch, bei dem Inhalte durch Fragen und Antworten gemeinsam entwickelt werden."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Was sind Suggestivfragen?",
+  "back": "Fragen, die die gewünschte Antwort bereits nahelegen; sie sind im Lehrgespräch ungeeignet."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Wichtigste Brainstorming-Regel?",
+  "back": "In der Sammelphase werden Ideen ohne Kritik und Bewertung gesammelt."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Was ist eine Mindmap?",
+  "back": "Eine grafische Darstellung eines Themas mit Hauptbegriff in der Mitte und verzweigten Ästen mit Stichwörtern."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Was ist Stationenlernen?",
+  "back": "Lernen an mehreren Stationen mit unterschiedlichen Aufgaben, die im eigenen Tempo bearbeitet werden."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Was bedeutet Lernen durch Lehren?",
+  "back": "Auszubildende erklären anderen Inhalte und festigen dadurch ihr eigenes Wissen."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Drei Lernzielbereiche?",
+  "back": "Kognitiv (Wissen, Denken), psychomotorisch (Fertigkeiten, Bewegung) und affektiv (Haltungen, Werte)."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Was unterscheidet Richtziel, Grobziel und Feinziel?",
+  "back": "Das Richtziel ist sehr allgemein, das Grobziel beschreibt einen Lernabschnitt, das Feinziel ein konkretes überprüfbares Verhalten."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Bestandteile eines vollständig formulierten Lernziels (nach Mager)?",
+  "back": "Beobachtbares Verhalten, Bedingungen der Ausführung und ein Beurteilungsmaßstab."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Warum sind Verben wie verstehen oder kennen ungeeignet für Lernziele?",
+  "back": "Weil sie nicht beobachtbar und damit nicht überprüfbar sind; besser sind Verben wie nennen, berechnen, anwenden."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Beispiel für ein psychomotorisches Lernziel?",
+  "back": "Ein Werkstück auf eine Toleranz von 0,1 mm feilen."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Beispiel für ein affektives Lernziel?",
+  "back": "Im Team respektvoll mit Kritik umgehen und Verantwortung übernehmen."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Beispiel für ein kognitives Lernziel?",
+  "back": "Die fünf Sicherheitsregeln nennen oder einen Rechenweg begründen."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Welche Methode passt zu affektiven Lernzielen wie Gesprächsverhalten?",
+  "back": "Das Rollenspiel mit Auswertung."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Was ist Blended Learning?",
+  "back": "Eine Kombination aus Präsenzlernen und digitalen Lernformen."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Nachteil eines langen Vortrags?",
+  "back": "Aufmerksamkeit und Beteiligung sinken, praktische Fertigkeiten werden kaum vermittelt."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Vorteil eines Flipchart?",
+  "back": "Ergebnisse entstehen sichtbar vor der Gruppe und bleiben für spätere Phasen verfügbar."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Wozu dient eine Pinnwand im Unterricht?",
+  "back": "Zum Sammeln, Ordnen und Gruppieren von Karten und Beiträgen der Teilnehmenden."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Kriterien für die Medienauswahl?",
+  "back": "Lernziel, Zielgruppe, Inhalt, Zeitrahmen, Raum und Ausstattung."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Was bedeutet Zielgruppenanalyse?",
+  "back": "Die Klärung von Alter, Vorwissen und Lernvoraussetzungen, um Methoden und Medien zu wählen."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Was ist eine vollständige Handlung?",
+  "back": "Der Ablauf von Informieren, Planen, Entscheiden, Ausführen, Kontrollieren und Bewerten durch den Lernenden selbst."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Was bedeutet Handlungsorientierung?",
+  "back": "Lernen durch eigenes Tun an praxisnahen Aufgaben mit anschließender Reflexion."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Lehrgrundsatz: vom Bekannten zum Unbekannten?",
+  "back": "Neues wird an vorhandenes Wissen und Erfahrungen angeknüpft."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Lehrgrundsatz: vom Einfachen zum Schweren?",
+  "back": "Lerninhalte werden nach steigender Schwierigkeit aufgebaut."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Warum früh wiederholen?",
+  "back": "Vergessen verläuft anfangs besonders schnell; frühe Wiederholung sichert die Inhalte länger."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Warum mehrere Sinne ansprechen?",
+  "back": "Inhalte werden besser behalten, wenn man sieht, hört und selbst handelt."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Was gehört an das Ende einer Unterweisung?",
+  "back": "Eine Lernerfolgskontrolle und eine konkrete Rückmeldung zum Lernstand."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Was ist eine Kontrollfrage?",
+  "back": "Eine Frage, mit der der Ausbilder prüft, ob Inhalte verstanden wurden."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Worauf ist beim Foto eines Auszubildenden für Lernmaterial zu achten?",
+  "back": "Datenschutz und Einwilligung; bei Minderjährigen auch die der Eltern."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Risiko beim Kopieren ganzer Buchkapitel?",
+  "back": "Verstoß gegen das Urheberrecht, wenn die zulässigen Grenzen überschritten werden."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Was ist eine Juniorfirma?",
+  "back": "Ein Übungsunternehmen, in dem Auszubildende realitätsnah Produkte planen, herstellen und vermarkten."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Was ist ein Lernauftrag?",
+  "back": "Eine betriebliche Aufgabe, die gezielt als Lerngelegenheit eingesetzt und anschließend besprochen wird."
+ },
+ {
+  "domain": "ha3_methoden_medien",
+  "front": "Aufgaben eines Moderators?",
+  "back": "Gespräch strukturieren, Zeit beachten, alle beteiligen und ohne eigene Dominanz leiten."
+ },
+ {
+  "domain": "ha3_lernschwierigkeiten",
+  "front": "Erster Schritt bei Lernschwierigkeiten",
+  "back": "Ein Gespräch führen und Ursachen gemeinsam klären, bevor Maßnahmen geplant werden."
+ },
+ {
+  "domain": "ha3_lernschwierigkeiten",
+  "front": "Legasthenie",
+  "back": "Lese-Rechtschreib-Störung, eine Teilleistungsstörung bei sonst normaler Intelligenz. Diagnose durch Fachleute, nicht durch den Ausbilder."
+ },
+ {
+  "domain": "ha3_lernschwierigkeiten",
+  "front": "Dyskalkulie",
+  "back": "Rechenschwäche als Teilleistungsstörung. Hilfreich sind kleine Lernschritte und Anschauung."
+ },
+ {
+  "domain": "ha3_lernschwierigkeiten",
+  "front": "Nachteilsausgleich in Prüfungen",
+  "back": "Anpassung der Prüfungsbedingungen, etwa mehr Zeit, bei Behinderung. Die fachlichen Anforderungen werden nicht gesenkt."
+ },
+ {
+  "domain": "ha3_lernschwierigkeiten",
+  "front": "Fachsprache bei Sprachbarrieren",
+  "back": "Fachwörter erklären, ein Glossar anlegen, Begriffe mit Bildern verknüpfen und Aufgaben in einfacher Sprache formulieren, ohne das fachliche Niveau zu senken."
+ },
+ {
+  "domain": "ha3_lernschwierigkeiten",
+  "front": "Prüfungsangst",
+  "back": "Hilft durch gute Vorbereitung, Probeprüfungen, klare Informationen über den Ablauf und das Üben von Entspannung. Der Ausbilder nimmt Sorgen ernst."
+ },
+ {
+  "domain": "ha3_lernschwierigkeiten",
+  "front": "Vergessenskurve nach Ebbinghaus",
+  "back": "Nach dem Lernen wird zunächst viel vergessen, daher sind frühe und wiederholte Wiederholungen besonders wirksam."
+ },
+ {
+  "domain": "ha3_lernschwierigkeiten",
+  "front": "Verteiltes statt massiertes Lernen",
+  "back": "Lernen in Portionen mit Pausen führt zu besserem Behalten als Lernen am Stück."
+ },
+ {
+  "domain": "ha3_lernschwierigkeiten",
+  "front": "Lerntypen: wie ist der Forschungsstand?",
+  "back": "Feste Lerntypen sind kaum belegt. Mehrere Sinne anzusprechen ist trotzdem sinnvoll."
+ },
+ {
+  "domain": "ha3_lernschwierigkeiten",
+  "front": "Lernen am Modell",
+  "back": "Lernen durch Beobachten und Nachahmen (Bandura). Der Ausbilder wirkt als Vorbild."
+ },
+ {
+  "domain": "ha3_lernschwierigkeiten",
+  "front": "Operantes Konditionieren",
+  "back": "Verhalten wird durch seine Folgen gesteuert: Belohnung verstärkt, Misserfolg schwächt (Skinner)."
+ },
+ {
+  "domain": "ha3_lernschwierigkeiten",
+  "front": "Erlernte Hilflosigkeit",
+  "back": "Rückzug nach wiederholten Misserfolgen aus dem Gefühl, nichts ändern zu können (Seligman). Gegenmittel sind kleine Erfolge."
+ },
+ {
+  "domain": "ha3_lernschwierigkeiten",
+  "front": "Scaffolding",
+  "back": "Zeitweilige Lernhilfen, die der Ausbilder schrittweise abbaut, sobald der Auszubildende die Aufgabe selbstständig beherrscht."
+ },
+ {
+  "domain": "ha3_lernschwierigkeiten",
+  "front": "Selbstwirksamkeitserwartung",
+  "back": "Das Vertrauen, Aufgaben durch eigenes Handeln bewältigen zu können (Bandura)."
+ },
+ {
+  "domain": "ha3_lernschwierigkeiten",
+  "front": "Intrinsisch oder extrinsisch motiviert?",
+  "back": "Intrinsisch: Lernen aus Interesse an der Sache. Extrinsisch: Lernen wegen Belohnung oder Druck von außen."
+ },
+ {
+  "domain": "ha3_lernschwierigkeiten",
+  "front": "Proaktive und retroaktive Hemmung",
+  "back": "Proaktiv: Altes stört das Neue. Retroaktiv: Neues überlagert das früher Gelernte."
+ },
+ {
+  "domain": "ha3_lernschwierigkeiten",
+  "front": "Positiver Transfer",
+  "back": "Früher Gelerntes erleichtert neue Aufgaben, besonders bei ähnlichen Anforderungen."
+ },
+ {
+  "domain": "ha3_lernschwierigkeiten",
+  "front": "Lernplateau",
+  "back": "Phase ohne sichtbaren Fortschritt trotz Üben. Das ist normal und kein Zeichen mangelnder Eignung."
+ },
+ {
+  "domain": "ha3_lernschwierigkeiten",
+  "front": "Elaboration als Lernstrategie",
+  "back": "Neues mit Vorwissen und Beispielen verknüpfen, um Verstehen und Behalten zu verbessern."
+ },
+ {
+  "domain": "ha3_lernschwierigkeiten",
+  "front": "Merkmale einer offenen Frage",
+  "back": "Beginnt oft mit einem W-Wort, lässt ausführliche Antworten zu und öffnet das Gespräch."
+ },
+ {
+  "domain": "ha3_lernschwierigkeiten",
+  "front": "Mnemotechnik (Eselsbrücke)",
+  "back": "Gedächtnisstütze, die neuen Stoff mit Bildern, Reimen oder Anfangsbuchstaben verknüpft und so das Behalten erleichtert."
+ },
+ {
+  "domain": "ha3_lernschwierigkeiten",
+  "front": "Aufbau von Förderzielen",
+  "back": "Konkret, messbar, attraktiv, realistisch und terminiert (SMART)."
+ },
+ {
+  "domain": "ha3_lernschwierigkeiten",
+  "front": "Förderkreislauf",
+  "back": "Beobachten, Ursachen klären, Maßnahmen vereinbaren, umsetzen, überprüfen und gegebenenfalls anpassen."
+ },
+ {
+  "domain": "ha3_lernschwierigkeiten",
+  "front": "Fehlerkultur in der Ausbildung",
+  "back": "Fehler als Lernchance nutzen, Sache und Person trennen, Nachfragen erwünschen."
+ },
+ {
+  "domain": "ha3_lernschwierigkeiten",
+  "front": "Anlaufstellen bei drohendem Ausbildungsabbruch",
+  "back": "Ausbildungsberater der Kammer, Berufsschule, Agentur für Arbeit und Bildungsträger mit abH oder Assistierter Ausbildung."
+ },
+ {
+  "domain": "ha3_zusatzqualifikation_verkuerzung",
+  "front": "Verkürzung der Ausbildung (§ 8 Abs. 1 BBiG)",
+  "back": "Auf gemeinsamen Antrag von Auszubildendem und Ausbildendem kürzt die zuständige Stelle, wenn das Ziel in der kürzeren Zeit erreichbar ist."
+ },
+ {
+  "domain": "ha3_zusatzqualifikation_verkuerzung",
+  "front": "Verlängerung der Ausbildung (§ 8 Abs. 2 BBiG)",
+  "back": "In Ausnahmefällen auf Antrag des Auszubildenden, wenn sie zum Erreichen des Ausbildungsziels erforderlich ist."
+ },
+ {
+  "domain": "ha3_zusatzqualifikation_verkuerzung",
+  "front": "Verlängerung nach nicht bestandener Prüfung (§ 21 Abs. 3 BBiG)",
+  "back": "Auf Verlangen bis zur nächsten Wiederholungsprüfung, höchstens um ein Jahr."
+ },
+ {
+  "domain": "ha3_zusatzqualifikation_verkuerzung",
+  "front": "Wiederholung der Abschlussprüfung",
+  "back": "Zweimal möglich (§ 37 Abs. 1 BBiG)."
+ },
+ {
+  "domain": "ha3_zusatzqualifikation_verkuerzung",
+  "front": "Vorzeitige Zulassung zur Abschlussprüfung",
+  "back": "Möglich, wenn die Leistungen es rechtfertigen und Ausbildender und Berufsschule angehört wurden (§ 45 Abs. 1 BBiG)."
+ },
+ {
+  "domain": "ha3_zusatzqualifikation_verkuerzung",
+  "front": "Ende des Ausbildungsverhältnisses bei bestandener Prüfung",
+  "back": "Mit Bekanntgabe des Ergebnisses durch den Prüfungsausschuss, auch wenn die Vertragszeit noch läuft (§ 21 Abs. 2 BBiG)."
+ },
+ {
+  "domain": "ha3_zusatzqualifikation_verkuerzung",
+  "front": "Zusatzqualifikation",
+  "back": "Zusätzliche Fertigkeiten, Kenntnisse und Fähigkeiten über die Ausbildungsordnung hinaus, gesondert prüfbar und bescheinigbar."
+ },
+ {
+  "domain": "ha3_zusatzqualifikation_verkuerzung",
+  "front": "Wahlqualifikationen",
+  "back": "Neu geordnete Ausbildungsordnungen sehen wählbare Qualifikationseinheiten vor, mit denen der Betrieb Schwerpunkte in der Ausbildung setzen kann."
+ },
+ {
+  "domain": "ha3_zusatzqualifikation_verkuerzung",
+  "front": "Grenze der Kürzung bei Teilzeit",
+  "back": "Die Kürzung der täglichen oder wöchentlichen Ausbildungszeit darf höchstens 50 Prozent betragen."
+ },
+ {
+  "domain": "ha3_zusatzqualifikation_verkuerzung",
+  "front": "Auslandsaufenthalt in der Ausbildung",
+  "back": "Teile der Ausbildung dürfen im Ausland stattfinden, höchstens ein Viertel der in der Ausbildungsordnung festgelegten Dauer (§ 2 Abs. 3 BBiG)."
+ },
+ {
+  "domain": "ha3_zusatzqualifikation_verkuerzung",
+  "front": "Regeldauer der Ausbildung nach § 5 BBiG",
+  "back": "Soll nicht weniger als zwei und nicht mehr als drei Jahre betragen."
+ },
+ {
+  "domain": "ha3_zusatzqualifikation_verkuerzung",
+  "front": "Wer entscheidet über Verkürzung und Verlängerung?",
+  "back": "Die zuständige Stelle, zum Beispiel die Kammer, nach Prüfung des Antrags."
+ },
+ {
+  "domain": "ha3_zusatzqualifikation_verkuerzung",
+  "front": "Probezeit",
+  "back": "Mindestens einen und höchstens vier Monate (§ 20 BBiG), unabhängig von einer Verkürzung der Ausbildung."
+ },
+ {
+  "domain": "ha3_zusatzqualifikation_verkuerzung",
+  "front": "Weiterbeschäftigung ohne Absprache nach der Prüfung",
+  "back": "Es gilt ein Arbeitsverhältnis auf unbestimmte Zeit als begründet (§ 24 BBiG)."
+ },
+ {
+  "domain": "ha3_zusatzqualifikation_verkuerzung",
+  "front": "Wichtig bei verkürzter Ausbildung",
+  "back": "Der Ausbildungsplan muss verdichtet und die Prüfungsvorbereitung sorgfältig geplant werden, die Prüfungsanforderungen bleiben gleich."
+ },
+ {
+  "domain": "ha3_konflikte_entwicklung",
+  "front": "Neun Stufen der Eskalation",
+  "back": "Glasl: drei Phasen, Win-win (Stufe 1 bis 3), Win-lose (4 bis 6), Lose-lose (7 bis 9)."
+ },
+ {
+  "domain": "ha3_konflikte_entwicklung",
+  "front": "Vier Seiten einer Nachricht",
+  "back": "Sachinhalt, Selbstoffenbarung, Beziehung und Appell (Schulz von Thun)."
+ },
+ {
+  "domain": "ha3_konflikte_entwicklung",
+  "front": "Erstes Axiom nach Watzlawick",
+  "back": "Man kann nicht nicht kommunizieren."
+ },
+ {
+  "domain": "ha3_konflikte_entwicklung",
+  "front": "Beziehungskonflikt",
+  "back": "Konflikt, der auf Sympathie, Respekt oder persönlichen Spannungen beruht und nicht auf einer Sachfrage. Er erfordert ein Gespräch über die Beziehung."
+ },
+ {
+  "domain": "ha3_konflikte_entwicklung",
+  "front": "Kompromiss",
+  "back": "Beide Seiten geben einen Teil ihrer Forderungen auf und treffen sich in der Mitte. Er ist schneller als ein Konsens, lässt aber oft beide nur teilweise zufrieden."
+ },
+ {
+  "domain": "ha3_konflikte_entwicklung",
+  "front": "Tuckman: vier Phasen der Gruppe",
+  "back": "Forming, Storming, Norming, Performing."
+ },
+ {
+  "domain": "ha3_konflikte_entwicklung",
+  "front": "Harvard-Konzept",
+  "back": "Menschen und Probleme trennen, Interessen statt Positionen betrachten und objektive Kriterien nutzen."
+ },
+ {
+  "domain": "ha3_konflikte_entwicklung",
+  "front": "Mediation",
+  "back": "Ein neutraler Dritter unterstützt die Parteien dabei, freiwillig selbst eine Lösung zu finden."
+ },
+ {
+  "domain": "ha3_konflikte_entwicklung",
+  "front": "Win-lose",
+  "back": "Eine Seite setzt sich durch, die andere verliert."
+ },
+ {
+  "domain": "ha3_konflikte_entwicklung",
+  "front": "Mobbing",
+  "back": "Systematisches, wiederholtes Schikanieren einer Person über längere Zeit."
+ },
+ {
+  "domain": "ha3_konflikte_entwicklung",
+  "front": "Cybermobbing",
+  "back": "Schikane und Bloßstellung über digitale Medien wie Messenger oder soziale Netzwerke."
+ },
+ {
+  "domain": "ha3_konflikte_entwicklung",
+  "front": "Sexuelle Belästigung nach AGG",
+  "back": "Nach § 3 Abs. 4 AGG eine Benachteiligung, Betroffene haben nach § 13 AGG ein Beschwerderecht."
+ },
+ {
+  "domain": "ha3_konflikte_entwicklung",
+  "front": "Erikson im Jugendalter",
+  "back": "Identität gegen Identitätsdiffusion."
+ },
+ {
+  "domain": "ha3_konflikte_entwicklung",
+  "front": "Pubertät als Entwicklungsaufgabe",
+  "back": "Ablösung von den Eltern und Aufbau einer eigenen Identität."
+ },
+ {
+  "domain": "ha3_konflikte_entwicklung",
+  "front": "Verteilungskonflikt",
+  "back": "Streit um knappe Ressourcen wie Werkzeug, Zeit oder Aufgaben."
+ },
+ {
+  "domain": "ha3_konflikte_entwicklung",
+  "front": "Zielkonflikt",
+  "back": "Streit, weil Beteiligte unvereinbare Ziele verfolgen."
+ },
+ {
+  "domain": "ha3_konflikte_entwicklung",
+  "front": "Kritikgespräch",
+  "back": "Sachlich, konkret, unter vier Augen, mit Gelegenheit zur Stellungnahme und gemeinsamer Vereinbarung."
+ },
+ {
+  "domain": "ha3_konflikte_entwicklung",
+  "front": "Jugend- und Auszubildendenvertretung",
+  "back": "Vertritt die Belange Jugendlicher und Auszubildender im Betrieb gegenüber Betriebsrat und Arbeitgeber."
+ },
+ {
+  "domain": "ha3_konflikte_entwicklung",
+  "front": "Fürsorgepflicht des Ausbilders",
+  "back": "Er muss Auszubildende vor Gefahren, auch durch Mobbing oder Gewalt, schützen und bei Konflikten handeln."
+ },
+ {
+  "domain": "ha3_konflikte_entwicklung",
+  "front": "Gruppenrolle",
+  "back": "Die erwartete Verhaltensweise eines Mitglieds in der Gruppe, zum Beispiel Wortführer oder Vermittler."
+ },
+ {
+  "domain": "ha3_konflikte_entwicklung",
+  "front": "Empathie",
+  "back": "Sich in die Lage des anderen hineinversetzen und dessen Gefühle ernst nehmen."
+ },
+ {
+  "domain": "ha3_konflikte_entwicklung",
+  "front": "Pflicht des Arbeitgebers nach § 12 AGG",
+  "back": "Er muss Benachteiligungen vorbeugen und bei Verstößen geeignete Maßnahmen treffen."
+ },
+ {
+  "domain": "ha3_konflikte_entwicklung",
+  "front": "Rollenkonflikt",
+  "back": "Entsteht aus widersprüchlichen Erwartungen an dieselbe Person."
+ },
+ {
+  "domain": "ha3_konflikte_entwicklung",
+  "front": "Erste Konfliktmaßnahme des Ausbilders",
+  "back": "Ein vertrauliches Gespräch führen, die Beobachtung schildern und Gründe erfragen."
+ },
+ {
+  "domain": "ha3_konflikte_entwicklung",
+  "front": "Beschwerde eines Auszubildenden",
+  "back": "Ernst nehmen, beide Seiten anhören, Ergebnis dokumentieren und vertraulich behandeln."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Was ist der Halo-Effekt (Überstrahlungseffekt) bei Beurteilungen?",
+  "back": "Ein einzelnes auffälliges Merkmal, positiv oder negativ, prägt die Bewertung aller anderen Merkmale."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Was bedeutet Tendenz zur Mitte?",
+  "back": "Der Beurteiler vermeidet extreme Urteile und vergibt überwiegend mittlere Noten."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Wie unterscheiden sich Milde- und Strengefehler?",
+  "back": "Mildefehler: zu gute Bewertung aus Wohlwollen. Strengefehler: zu schlechte Bewertung durch überhöhte Maßstäbe."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Was ist der Recency-Effekt?",
+  "back": "Zuletzt Beobachtetes wird überbewertet und prägt das Urteil über den gesamten Zeitraum."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Was versteht man unter dem Primacy-Effekt?",
+  "back": "Der erste Eindruck bleibt dominant, auch wenn spätere Beobachtungen ihm widersprechen."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Was ist der Kontrasteffekt?",
+  "back": "Die Bewertung hängt vom Vergleich mit der zuvor beurteilten Person ab, nicht vom Lernziel."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Was ist ein Sympathiefehler?",
+  "back": "Persönliche Zu- oder Abneigung beeinflusst die Beurteilung der Leistung."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Was ist Projektion als Beurteilungsfehler?",
+  "back": "Eigene Eigenschaften und Maßstäbe werden unbewusst auf andere übertragen und als Messlatte genutzt."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Was beschreibt die selbsterfüllende Prophezeiung?",
+  "back": "Die Erwartung des Beurteilers verändert das Verhalten des Azubis, sodass sich die Erwartung bestätigt."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Wie lassen sich Beurteilungsfehler verringern?",
+  "back": "Beobachtungen laufend schriftlich festhalten, feste Kriterien nutzen und Beurteiler schulen."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Nenne die drei Bezugsnormen der Leistungsbeurteilung.",
+  "back": "Sachliche (Lernziele), soziale (Gruppe) und individuelle (frühere eigene Leistung) Bezugsnorm."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Welche Bezugsnorm eignet sich zur Prüfung der Lernzielerreichung?",
+  "back": "Die sachliche Bezugsnorm, also der Vergleich mit definierten Anforderungen."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Welche drei Gütekriterien gelten für Beurteilungen und Tests?",
+  "back": "Objektivität, Reliabilität (Zuverlässigkeit) und Validität (Gültigkeit)."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Was bedeutet Objektivität einer Beurteilung?",
+  "back": "Das Ergebnis ist unabhängig von der beurteilenden Person."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Was bedeutet Validität?",
+  "back": "Ein Verfahren misst tatsächlich das, was es messen soll."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Was bedeutet Reliabilität?",
+  "back": "Die Messung ist genau und liefert unter gleichen Bedingungen wiederholbar dasselbe Ergebnis."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Wozu dient die Zwischenprüfung?",
+  "back": "Zur Ermittlung des Ausbildungsstands, damit Lücken früh erkannt und gefördert werden können."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Welche Besonderheit hat die gestreckte Abschlussprüfung?",
+  "back": "Teil 1 ersetzt die Zwischenprüfung und geht mit einem Anteil in das Gesamtergebnis ein."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Welche Pflicht haben Ausbildende zum Ausbildungsnachweis?",
+  "back": "Sie müssen die Führung ermöglichen und die Nachweise regelmäßig durchsehen."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Wer muss bei allgemeinen Beurteilungsgrundsätzen zustimmen?",
+  "back": "Der Betriebsrat (§ 94 BetrVG)."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Aus welchen Bereichen besteht Handlungskompetenz?",
+  "back": "Fach-, Methoden-, Sozial- und Selbstkompetenz im Zusammenspiel."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Was ist ein Beurteilungsbogen mit Skala?",
+  "back": "Gebundene Beurteilung: vorgegebene Merkmale werden auf einer Skala eingeschätzt."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Was kennzeichnet eine freie Beurteilung?",
+  "back": "Beschreibung in eigenen Worten, individuell, aber schwer vergleichbar und stärker subjektiv."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Was heißt Kriterien operationalisieren?",
+  "back": "Abstrakte Merkmale als konkretes, beobachtbares Verhalten beschreiben."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Welche Methode prüft psychomotorische Lernziele?",
+  "back": "Die Arbeitsprobe mit festgelegten Bewertungskriterien."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Welche Methode prüft Verständnis und Begründungsfähigkeit?",
+  "back": "Das Fachgespräch mit gezielten Warum-Fragen."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Was unterscheidet formative von summativer Beurteilung?",
+  "back": "Formativ begleitet und fördert den Lernprozess, summativ fasst das Ergebnis am Ende zusammen."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Wie lautet der IHK-Notenschlüssel in Punkten?",
+  "back": "100 bis 92 sehr gut, 91 bis 81 gut, 80 bis 67 befriedigend, 66 bis 50 ausreichend, 49 bis 30 mangelhaft, 29 bis 0 ungenügend."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Ab wie vielen Punkten gilt eine Leistung nach dem IHK-Schlüssel als ausreichend?",
+  "back": "Ab 50 Punkten."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Wie berechnet man einen Prozentwert aus Punkten?",
+  "back": "Erreichte Punkte geteilt durch mögliche Punkte mal 100."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Nenne wichtige Regeln für Feedback.",
+  "back": "Zeitnah, konkret, beschreibend statt wertend, auf Verhalten bezogen, in geschütztem Rahmen."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Was ist eine Ich-Botschaft?",
+  "back": "Aussage über eigene Wahrnehmung und Gefühle statt eines Vorwurfs an das Gegenüber."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Welche Regel gilt für den Feedbacknehmer?",
+  "back": "Zuhören, nachfragen, nicht rechtfertigen und selbst entscheiden, was daraus folgt."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Was ist der blinde Fleck im Johari-Fenster?",
+  "back": "Verhalten, das andere sehen, die Person selbst aber nicht."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Was ist der Ablauf eines Beurteilungsgesprächs?",
+  "back": "Begrüßung, Selbsteinschätzung des Azubis, Rückmeldung des Ausbilders, Zielvereinbarung."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Was bedeutet SMART bei Zielen?",
+  "back": "Spezifisch, messbar, attraktiv, realistisch, terminiert."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Was ist aktives Zuhören?",
+  "back": "Zuwendung zeigen, mit eigenen Worten wiedergeben und gezielt nachfragen."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Warum sollte man offene Fragen stellen?",
+  "back": "Sie regen zum Erzählen an und liefern mehr Information als Ja-Nein-Fragen."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Was ist ein Portfolio in der Ausbildung?",
+  "back": "Eine Mappe mit Arbeitsproben und Reflexionen, die Lernfortschritte dokumentiert."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Was ist 360-Grad-Feedback?",
+  "back": "Rückmeldung aus mehreren Rollen, etwa von Ausbilder, Fachkräften und Kollegen."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Wozu dient eine Lernstandserhebung?",
+  "back": "Sie erfasst Vorkenntnisse, damit die Unterweisung gezielt daran anknüpft."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Wie wird Gruppenarbeit fair beurteilt?",
+  "back": "Individuelle Beiträge nach Kriterien erfassen und das Gruppenergebnis würdigen."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Was ist der Unterschied zwischen Beobachtung und Bewertung?",
+  "back": "Beobachtung beschreibt Wahrnehmbares ohne Wertung, Bewertung ordnet es ein."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Welches Recht haben Azubis an ihrer Personalakte?",
+  "back": "Sie können Einsicht in ihre Personalakte nehmen."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Wer kann beim Beurteilungsgespräch hinzugezogen werden?",
+  "back": "Auf Wunsch des Beschäftigten ein Mitglied des Betriebsrats (§ 82 BetrVG)."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Was ist der Bestätigungsfehler?",
+  "back": "Informationen, die das bestehende Urteil stützen, werden bevorzugt wahrgenommen."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Was gehört in die Dokumentation einer Beurteilung?",
+  "back": "Datum, Zeitraum, Kriterien, konkrete Beobachtungen und vereinbarte Ziele."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Wie prüft man affektive Lernziele?",
+  "back": "Durch Beobachtung im Arbeitsalltag und Reflexionsgespräche."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Warum ist eine gewichtete Gesamtnote sinnvoll?",
+  "back": "Sie bildet unterschiedlich wichtige Kriterien entsprechend ihrer Bedeutung ab."
+ },
+ {
+  "domain": "ha3_leistungsbewertung",
+  "front": "Wie wird das Beurteilungsgespräch idealerweise vorbereitet?",
+  "back": "Beobachtungen sichten, Ziele festlegen, Raum planen und Termin rechtzeitig ankündigen."
+ },
+ {
+  "domain": "ha3_interkulturell",
+  "front": "Eisbergmodell der Kultur",
+  "back": "Sichtbar sind Verhalten und Bräuche, unter der Oberfläche liegen Werte, Normen und Grundannahmen."
+ },
+ {
+  "domain": "ha3_interkulturell",
+  "front": "Machtdistanz (Hofstede)",
+  "back": "Grad, in dem ungleich verteilte Macht akzeptiert wird."
+ },
+ {
+  "domain": "ha3_interkulturell",
+  "front": "Individualismus und Kollektivismus",
+  "back": "Betonung der Eigenständigkeit oder der Gruppenzugehörigkeit."
+ },
+ {
+  "domain": "ha3_interkulturell",
+  "front": "Unsicherheitsvermeidung",
+  "back": "Wunsch nach festen Regeln und klaren Abläufen, um Ungewissheit zu verringern."
+ },
+ {
+  "domain": "ha3_interkulturell",
+  "front": "High-Context-Kommunikation",
+  "back": "Vieles bleibt unausgesprochen und wird aus Situation und Beziehung erschlossen."
+ },
+ {
+  "domain": "ha3_interkulturell",
+  "front": "Low-Context-Kommunikation",
+  "back": "Botschaften werden direkt und ausdrücklich formuliert."
+ },
+ {
+  "domain": "ha3_interkulturell",
+  "front": "Monochrones Zeitverständnis",
+  "back": "Aufgaben nacheinander, Termine werden streng eingehalten."
+ },
+ {
+  "domain": "ha3_interkulturell",
+  "front": "Polychrones Zeitverständnis",
+  "back": "Mehrere Dinge gleichzeitig, Zeit wird flexibel gehandhabt."
+ },
+ {
+  "domain": "ha3_interkulturell",
+  "front": "Stereotyp",
+  "back": "Vereinfachendes, verallgemeinerndes Bild von einer Gruppe."
+ },
+ {
+  "domain": "ha3_interkulturell",
+  "front": "Vorurteil",
+  "back": "Wertendes Urteil über Menschen, das auf einem Stereotyp beruht."
+ },
+ {
+  "domain": "ha3_interkulturell",
+  "front": "Kulturschock",
+  "back": "Verunsicherung beim Kontakt mit ungewohnten Regeln und Gewohnheiten."
+ },
+ {
+  "domain": "ha3_interkulturell",
+  "front": "Ethnozentrismus",
+  "back": "Die eigene Kultur wird zum Maßstab für andere."
+ },
+ {
+  "domain": "ha3_interkulturell",
+  "front": "Akkulturation",
+  "back": "Wechselseitiger Prozess, in dem Elemente einer anderen Kultur übernommen werden."
+ },
+ {
+  "domain": "ha3_interkulturell",
+  "front": "Ambiguitätstoleranz",
+  "back": "Fähigkeit, Mehrdeutigkeit und Unsicherheit auszuhalten."
+ },
+ {
+  "domain": "ha3_interkulturell",
+  "front": "Perspektivwechsel",
+  "back": "Eine Situation aus der Sicht der anderen Person betrachten."
+ },
+ {
+  "domain": "ha4_pruefung_anmeldung",
+  "front": "Beschlussfassung des Prüfungsausschusses",
+  "back": "Der Prüfungsausschuss beschließt mit Stimmenmehrheit der Mitglieder und ist beschlussfähig, wenn mindestens zwei Drittel der Mitglieder, mindestens drei, mitwirken (§ 41 BBiG)."
+ },
+ {
+  "domain": "ha4_pruefung_anmeldung",
+  "front": "Muss die Zwischenprüfung bestanden werden?",
+  "back": "Nein. Für die Zulassung zur Abschlussprüfung genügt die Teilnahme."
+ },
+ {
+  "domain": "ha4_pruefung_anmeldung",
+  "front": "Was ist der Ausbildungsnachweis?",
+  "back": "Das schriftliche oder elektronische Berichtsheft, das der Auszubildende während der Ausbildungszeit führt und der Ausbildende regelmäßig durchsieht."
+ },
+ {
+  "domain": "ha4_pruefung_anmeldung",
+  "front": "Welche Zulassungsvoraussetzungen nennt § 43 BBiG?",
+  "back": "Ausbildungszeit endet höchstens zwei Monate nach dem Prüfungstermin, Teilnahme an Zwischenprüfungen, geführter Ausbildungsnachweis, Eintragung im Verzeichnis."
+ },
+ {
+  "domain": "ha4_pruefung_anmeldung",
+  "front": "Was bedeutet vorzeitige Zulassung?",
+  "back": "Auszubildende können vor Ablauf der Ausbildungszeit zugelassen werden, wenn ihre Leistungen es rechtfertigen und Ausbildende sowie Berufsschule gehört wurden (§ 45 Abs. 1)."
+ },
+ {
+  "domain": "ha4_pruefung_anmeldung",
+  "front": "Wer entscheidet über die Zulassung zur Abschlussprüfung?",
+  "back": "Die zuständige Stelle. Hält sie die Voraussetzungen nicht für gegeben, entscheidet der Prüfungsausschuss (§ 46 BBiG)."
+ },
+ {
+  "domain": "ha4_pruefung_anmeldung",
+  "front": "Was ist die Externenzulassung?",
+  "back": "Zulassung ohne Ausbildungsverhältnis nach Tätigkeit im Beruf von mindestens dem Eineinhalbfachen der vorgeschriebenen Ausbildungszeit (§ 45 Abs. 2)."
+ },
+ {
+  "domain": "ha4_pruefung_anmeldung",
+  "front": "Wie oft darf die Abschlussprüfung wiederholt werden?",
+  "back": "Zweimal (§ 37 BBiG)."
+ },
+ {
+  "domain": "ha4_pruefung_anmeldung",
+  "front": "Was gilt bei nicht bestandener Abschlussprüfung für das Ausbildungsverhältnis?",
+  "back": "Der Auszubildende kann Verlängerung bis zur nächsten Wiederholungsprüfung verlangen, höchstens um ein Jahr (§ 21 Abs. 3 BBiG)."
+ },
+ {
+  "domain": "ha4_pruefung_anmeldung",
+  "front": "Wann endet das Ausbildungsverhältnis bei vorzeitigem Bestehen?",
+  "back": "Mit der Bekanntgabe des Prüfungsergebnisses durch den Prüfungsausschuss (§ 21 Abs. 2 BBiG)."
+ },
+ {
+  "domain": "ha4_pruefung_anmeldung",
+  "front": "Wie ist der Prüfungsausschuss besetzt?",
+  "back": "Mindestens drei Mitglieder: Arbeitgeber- und Arbeitnehmerbeauftragte in gleicher Zahl und mindestens eine Lehrkraft einer berufsbildenden Schule."
+ },
+ {
+  "domain": "ha4_pruefung_anmeldung",
+  "front": "Was ist eine gestreckte Abschlussprüfung?",
+  "back": "Eine Prüfung in zwei zeitlich getrennten Teilen, bei der Teil 1 die Zwischenprüfung ersetzt und in das Gesamtergebnis einfließt."
+ },
+ {
+  "domain": "ha4_pruefung_anmeldung",
+  "front": "Was stellt die Abschlussprüfung fest?",
+  "back": "Ob der Prüfling die berufliche Handlungsfähigkeit erworben hat (§ 38 BBiG)."
+ },
+ {
+  "domain": "ha4_pruefung_anmeldung",
+  "front": "Welche Freistellung gilt für Prüfungen?",
+  "back": "Der Ausbildende muss für Prüfungen freistellen (§ 15 BBiG). Jugendliche haben zusätzlich frei am Arbeitstag vor der schriftlichen Abschlussprüfung (§ 10 JArbSchG)."
+ },
+ {
+  "domain": "ha4_pruefung_anmeldung",
+  "front": "Was ist ein Nachteilsausgleich?",
+  "back": "Eine Anpassung der Prüfungsbedingungen bei Behinderung (§ 65 BBiG), ohne die inhaltlichen Anforderungen zu senken."
+ },
+ {
+  "domain": "ha4_pruefung_anmeldung",
+  "front": "Wie lautet der übliche IHK-Notenschlüssel?",
+  "back": "100 bis 92 sehr gut, 91 bis 81 gut, 80 bis 67 befriedigend, 66 bis 50 ausreichend, 49 bis 30 mangelhaft, 29 bis 0 ungenügend."
+ },
+ {
+  "domain": "ha4_pruefung_anmeldung",
+  "front": "Wie viele Punkte sind zum Bestehen nötig?",
+  "back": "Mindestens 50 Punkte, also die Note ausreichend."
+ },
+ {
+  "domain": "ha4_pruefung_anmeldung",
+  "front": "Was passiert bei einem Täuschungsversuch?",
+  "back": "Die Prüfungsordnung der zuständigen Stelle regelt die Folgen, etwa Bewertung mit null Punkten oder Nichtbestehen."
+ },
+ {
+  "domain": "ha4_pruefung_anmeldung",
+  "front": "Welcher Rechtsbehelf besteht gegen ein Prüfungsergebnis?",
+  "back": "Der Widerspruch bei der zuständigen Stelle, meist innerhalb eines Monats nach Bekanntgabe."
+ },
+ {
+  "domain": "ha4_pruefung_anmeldung",
+  "front": "Wer meldet zur Abschlussprüfung an?",
+  "back": "Der Ausbildende gemeinsam mit dem Auszubildenden, der die Anmeldung unterschreibt, fristgerecht bei der zuständigen Stelle."
+ },
+ {
+  "domain": "ha4_pruefung_anmeldung",
+  "front": "Was ist ein betrieblicher Auftrag?",
+  "back": "Eine Prüfungsform, bei der der Prüfling einen realen Auftrag bearbeitet, dokumentiert und im Fachgespräch begründet."
+ },
+ {
+  "domain": "ha4_pruefung_anmeldung",
+  "front": "Welche Mittel muss der Ausbildende für die Prüfung stellen?",
+  "back": "Kostenlos alle Ausbildungsmittel, die für Zwischen- und Abschlussprüfungen erforderlich sind (§ 14 BBiG)."
+ },
+ {
+  "domain": "ha4_pruefung_anmeldung",
+  "front": "Wie kann der Ausbilder Prüfungsangst begegnen?",
+  "back": "Prüfungssituationen üben, Lernstrategien vermitteln, Rückmeldung geben und Entspannungstechniken anbieten."
+ },
+ {
+  "domain": "ha4_pruefung_anmeldung",
+  "front": "Was ist der erste Schritt der betrieblichen Prüfungsvorbereitung?",
+  "back": "Den Ausbildungsstand mit den Prüfungsanforderungen abgleichen und Lücken gezielt schließen."
+ },
+ {
+  "domain": "ha4_pruefung_anmeldung",
+  "front": "Wie nutzt der Ausbilder die Zwischenprüfung?",
+  "back": "Als Grundlage für ein Gespräch über Stärken und Lücken und für einen Förderplan."
+ },
+ {
+  "domain": "ha4_zeugnis",
+  "front": "Rechtsgrundlage für das Ausbildungszeugnis?",
+  "back": "§ 16 Berufsbildungsgesetz (BBiG)."
+ },
+ {
+  "domain": "ha4_zeugnis",
+  "front": "Wann muss ein Zeugnis ausgestellt werden?",
+  "back": "Bei Beendigung des Berufsausbildungsverhältnisses; der Anspruch besteht auch bei vorzeitiger Beendigung."
+ },
+ {
+  "domain": "ha4_zeugnis",
+  "front": "Inhalt des einfachen Zeugnisses?",
+  "back": "Art, Dauer und Ziel der Ausbildung sowie erworbene Fertigkeiten, Kenntnisse und Fähigkeiten."
+ },
+ {
+  "domain": "ha4_zeugnis",
+  "front": "Inhalt des qualifizierten Zeugnisses?",
+  "back": "Zusätzlich Angaben zu Führung, Leistung und besonderen fachlichen Fähigkeiten; nur auf Verlangen."
+ },
+ {
+  "domain": "ha4_zeugnis",
+  "front": "Ist die elektronische Form für das Zeugnis erlaubt?",
+  "back": "Nur mit Einwilligung des Auszubildenden (§ 16 Abs. 1 BBiG); sonst bleibt es bei der schriftlichen Form."
+ },
+ {
+  "domain": "ha4_zeugnis",
+  "front": "Wer unterschreibt das Zeugnis, wenn der Ausbildende nicht selbst ausgebildet hat?",
+  "back": "Der Ausbildende, und der Ausbilder soll es ebenfalls unterschreiben."
+ },
+ {
+  "domain": "ha4_zeugnis",
+  "front": "Grundsätze der Zeugnissprache?",
+  "back": "Wahrheit und Wohlwollen; keine Geheimzeichen oder versteckten Botschaften."
+ },
+ {
+  "domain": "ha4_zeugnis",
+  "front": "Wendung für sehr gut?",
+  "back": "Stets zu unserer vollsten Zufriedenheit."
+ },
+ {
+  "domain": "ha4_zeugnis",
+  "front": "Wendung für gut?",
+  "back": "Zu unserer vollen Zufriedenheit."
+ },
+ {
+  "domain": "ha4_zeugnis",
+  "front": "Wendung für befriedigend?",
+  "back": "Zu unserer Zufriedenheit."
+ },
+ {
+  "domain": "ha4_zeugnis",
+  "front": "Was ist der Halo-Effekt?",
+  "back": "Ein hervorstechendes Merkmal überstrahlt die Beurteilung aller anderen Merkmale."
+ },
+ {
+  "domain": "ha4_zeugnis",
+  "front": "Was ist der Mildefehler?",
+  "back": "Zu wohlwollende Beurteilung aller Leistungen, oft aus Konfliktscheu."
+ },
+ {
+  "domain": "ha4_zeugnis",
+  "front": "Was ist die Tendenz zur Mitte?",
+  "back": "Extreme Bewertungen werden gemieden, es werden überwiegend Mittelwerte vergeben."
+ },
+ {
+  "domain": "ha4_zeugnis",
+  "front": "Zwischenzeugnis",
+  "back": "Bei berechtigtem Interesse, etwa einem Wechsel des Ausbilders, kann der Auszubildende ein Zwischenzeugnis verlangen."
+ },
+ {
+  "domain": "ha4_zeugnis",
+  "front": "Was ist der Primacy-Effekt?",
+  "back": "Der erste Eindruck prägt die gesamte Beurteilung."
+ },
+ {
+  "domain": "ha4_zeugnis",
+  "front": "Was ist der Kontrastfehler?",
+  "back": "Die Beurteilung wird durch den Vergleich mit anderen Personen verzerrt."
+ },
+ {
+  "domain": "ha4_zeugnis",
+  "front": "Wie wird ein Beurteilungsgespräch vorbereitet?",
+  "back": "Mit konkreten Beobachtungen, festen Kriterien, ruhigem Rahmen und Zeitplan."
+ },
+ {
+  "domain": "ha4_zeugnis",
+  "front": "Zweck der Zwischenprüfung?",
+  "back": "Feststellung des Ausbildungsstandes, damit rechtzeitig nachgesteuert werden kann."
+ },
+ {
+  "domain": "ha4_zeugnis",
+  "front": "Was gilt bei nicht bestandener Abschlussprüfung?",
+  "back": "Auf Verlangen verlängert sich das Ausbildungsverhältnis bis zur Wiederholungsprüfung, höchstens um ein Jahr."
+ },
+ {
+  "domain": "ha4_zeugnis",
+  "front": "Zweck des Ausbildungsnachweises?",
+  "back": "Dokumentation des Ausbildungsverlaufs und Anlass für Feedback durch den Ausbilder."
+ },
+ {
+  "domain": "ha4_weiterbildung",
+  "front": "Auf welchem DQR-Niveau liegen Meister und Fachwirt?",
+  "back": "Niveau 6, wie der Bachelor."
+ },
+ {
+  "domain": "ha4_weiterbildung",
+  "front": "Auf welchem DQR-Niveau liegt die dreijährige duale Ausbildung?",
+  "back": "Niveau 4."
+ },
+ {
+  "domain": "ha4_weiterbildung",
+  "front": "Auf welchem DQR-Niveau liegt die zweijährige duale Ausbildung?",
+  "back": "Niveau 3."
+ },
+ {
+  "domain": "ha4_weiterbildung",
+  "front": "Auf welchem Niveau liegt der Master Professional?",
+  "back": "Niveau 7, wie der Master."
+ },
+ {
+  "domain": "ha4_weiterbildung",
+  "front": "Nenne die drei Stufen der Höheren Berufsbildung.",
+  "back": "Geprüfter Berufsspezialist (DQR 5), Bachelor Professional (DQR 6), Master Professional (DQR 7)."
+ },
+ {
+  "domain": "ha4_weiterbildung",
+  "front": "Was regelt § 24 BBiG?",
+  "back": "Wird ein Azubi nach der Ausbildung ohne Vereinbarung weiterbeschäftigt, gilt ein unbefristetes Arbeitsverhältnis."
+ },
+ {
+  "domain": "ha4_weiterbildung",
+  "front": "Was ist der Unterschied zwischen Fortbildung und Umschulung?",
+  "back": "Fortbildung erweitert die Handlungsfähigkeit im Beruf, Umschulung führt zu einer anderen Tätigkeit."
+ },
+ {
+  "domain": "ha4_weiterbildung",
+  "front": "Was fördert das Aufstiegs-BAföG?",
+  "back": "Maßnahmen der Höheren Berufsbildung, etwa Meisterlehrgänge, mit Zuschuss und Darlehen."
+ },
+ {
+  "domain": "ha4_weiterbildung",
+  "front": "Welcher Meisterprüfungsteil enthält die AEVO-Inhalte?",
+  "back": "Teil IV, die berufs- und arbeitspädagogische Prüfung."
+ },
+ {
+  "domain": "ha4_weiterbildung",
+  "front": "Welche Hochschulzugangsberechtigung bringt der Meister?",
+  "back": "Die allgemeine Hochschulzugangsberechtigung."
+ },
+ {
+  "domain": "ha4_weiterbildung",
+  "front": "Was ist ein ausbildungsintegrierendes duales Studium?",
+  "back": "Studium und Berufsausbildung verzahnt, mit Hochschul- und Berufsabschluss."
+ },
+ {
+  "domain": "ha4_weiterbildung",
+  "front": "Was ist ein praxisintegrierendes duales Studium?",
+  "back": "Studium mit Praxisphasen im Betrieb, aber ohne zusätzlichen Berufsabschluss."
+ },
+ {
+  "domain": "ha4_weiterbildung",
+  "front": "Was erlaubt § 7a BBiG?",
+  "back": "Teilzeitberufsausbildung auf Vereinbarung im Ausbildungsvertrag, Kürzung höchstens 50 Prozent."
+ },
+ {
+  "domain": "ha4_weiterbildung",
+  "front": "Was erlaubt § 45 BBiG?",
+  "back": "Vorzeitige Zulassung zur Abschlussprüfung bei überdurchschnittlichen Leistungen."
+ },
+ {
+  "domain": "ha4_weiterbildung",
+  "front": "Anpassungs- und Aufstiegsfortbildung",
+  "back": "Die Anpassungsfortbildung erhält oder erweitert vorhandene Kenntnisse. Die Aufstiegsfortbildung führt zu einer höheren beruflichen Qualifikation."
+ },
+ {
+  "domain": "ha4_weiterbildung",
+  "front": "Wer nimmt Fortbildungsprüfungen der Höheren Berufsbildung ab?",
+  "back": "Die zuständigen Stellen, etwa IHK oder Handwerkskammer."
+ },
+ {
+  "domain": "ha4_weiterbildung",
+  "front": "Wie lange ist eine sachgrundlose Befristung nach TzBfG höchstens möglich?",
+  "back": "Bis zu zwei Jahre, wenn zuvor kein Arbeitsverhältnis mit demselben Arbeitgeber bestand."
+ },
+ {
+  "domain": "ha4_weiterbildung",
+  "front": "Wofür steht der Europass?",
+  "back": "Er dokumentiert Qualifikationen und Kompetenzen europaweit nachvollziehbar."
+ },
+ {
+  "domain": "ha4_weiterbildung",
+  "front": "Was ist Personalentwicklung?",
+  "back": "Planung von Qualifizierung und Entwicklungswegen passend zu Betriebsbedarf und Neigung."
+ },
+ {
+  "domain": "ha4_weiterbildung",
+  "front": "Wer regelt Bildungsurlaub in Deutschland überwiegend?",
+  "back": "Die Bundesländer in eigenen Gesetzen."
+ }
+]
